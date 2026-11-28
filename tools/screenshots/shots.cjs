@@ -104,13 +104,13 @@ module.exports = [
       const page = await openApp();
       for (const [section, file, slug] of [
         ['general', 'settings-general.webp', 'settings'],
-        ['ratings', 'settings-star-ratings.webp', 'settings'],
+        ['ratings', 'settings-star-ratings.webp', ['settings', 'scenes-and-sharpness']],
         ['performance', 'settings-performance.webp', 'faster-analysis'],
         ['species', 'settings-species.webp', 'bird-regions'],
         ['keyboard', 'settings-keyboard.webp', 'keyboard-shortcuts'],
       ]) {
         await openSettings(page, sleep, section);
-        await save(page, slug, file, { selector: '#settingsDlg' });
+        for (const s of [].concat(slug)) await save(page, s, file, { selector: '#settingsDlg' });
         await page.click('#settingsCancel');
         await sleep(400);
       }
@@ -131,6 +131,7 @@ module.exports = [
       await page.evaluate((p) => openFolderSettingsDialog(p), roots[0]);
       await sleep(1500);
       await save(page, 'data-and-storage', 'folder-settings.webp', { selector: '#folderSettingsDlg' });
+      await save(page, 'bird-regions', 'folder-settings.webp', { selector: '#folderSettingsDlg' });
     },
   },
   {
