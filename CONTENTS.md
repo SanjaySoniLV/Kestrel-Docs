@@ -1,9 +1,11 @@
 # Contents
 
+> FP3 pass (2026-11-28): Cull mode, smart search, keyboard shortcuts and the FAQ are checked against the FP3 app and published on the website. The rest (analyze, install, scenes, bird regions, Perch, send feedback) are still `draft: true`: they predate the redesigned Analyze dialog, Settings and Feedback windows and need re-checking against them before publishing.
+
 Every guide, grouped by topic in reading order. ✏️ = drafted in this repo (`draft: true`).
 ↗ = already on Field Notes, linked rather than copied. ☐ = planned, not written yet.
 
-The address of each page on the website is `projectkestrel.org/notes/<slug>/`.
+The address of each page on the website is `projectkestrel.org/docs/<slug>/`.
 
 ## Getting started
 
@@ -29,9 +31,10 @@ The address of each page on the website is `projectkestrel.org/notes/<slug>/`.
 | | Page | Slug |
 |---|---|---|
 | ✏️ | [Scenes, Sharpness and Star Ratings](guides/scenes-and-sharpness/index.md) | `scenes-and-sharpness` |
-| ✏️ | [Cull a Folder with the Culling Assistant](guides/culling-assistant/index.md) | `culling-assistant` |
+| ✏️ | [Cull a folder with Cull mode](guides/cull-mode/index.md) | `cull-mode` |
+| ✏️ | [Find photos with smart search](guides/smart-search/index.md) | `smart-search` |
+| ✏️ | [Keyboard shortcuts](guides/keyboard-shortcuts/index.md) | `keyboard-shortcuts` |
 | ↗ | Understanding XMP Metadata | `metadata-help` |
-| ☐ | Smart search: find photos by species or by describing them | `smart-search` |
 | ☐ | Merging, splitting and regrouping scenes | `fix-scenes` |
 | ☐ | Fixing a wrong camera clock (Adjust Capture Time) | `adjust-capture-time` |
 

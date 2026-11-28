@@ -36,7 +36,7 @@ Start with [CONTENTS.md](CONTENTS.md) to see the pages and how they're grouped.
 ## How to write a page
 
 1. Copy `templates/guide.md` to `guides/<slug>/index.md`. The folder name is the page's address:
-   `guides/bird-regions/index.md` becomes `projectkestrel.org/notes/bird-regions/`. Use short,
+   `guides/bird-regions/index.md` becomes `projectkestrel.org/docs/bird-regions/`. Use short,
    lowercase words joined by hyphens, and check the slug isn't already used on Field Notes (see
    [Existing Field Notes guides](#existing-field-notes-guides)).
 2. Fill in the frontmatter (below) and write the page. Read [STYLE_GUIDE.md](STYLE_GUIDE.md) first.
@@ -81,7 +81,7 @@ don't normally need either.
 Link to other pages by their **site address**, not their file path, so links keep working after
 the merge:
 
-- another guide in this repo or on Field Notes: `[Choose your bird region](/notes/bird-regions/)`
+- another guide in this repo or on Field Notes: `[Choose your bird region](/docs/bird-regions/)`
 - other parts of the website: `[Download page](/download)`, `[Perch](/perch)`, `[contact form](/contact)`
 
 These links don't resolve when you browse this repo on GitHub. That's expected.

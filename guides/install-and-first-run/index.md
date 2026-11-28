@@ -10,7 +10,7 @@ order: 10
 ---
 Project Kestrel is a free, open-source app that sorts through your bird photos on your own computer. It finds the birds, groups each burst into a scene, ranks every photo by how sharp the bird is, and suggests a species. This page gets you from download to your first look around.
 
-> **Everything runs on your computer.** Kestrel doesn't need an account or an internet connection to analyze and browse your photos. You only sign in if you choose to use [Perch](/notes/perch-introduction/) or Cloud Compute.
+> **Everything runs on your computer.** Kestrel doesn't need an account or an internet connection to analyze and browse your photos. You only sign in if you choose to use [Perch](/docs/perch-introduction/) or Cloud Compute.
 
 ## Get the app
 
@@ -44,7 +44,7 @@ You can replay the tour at any time with the **Tutorial** button at the bottom l
 ![The tutorial chooser offering "Just the basics" or "Walk me through everything"](tutorial-chooser.png)
 
 - **Just the basics** is about eight quick steps: scenes, ratings, the filter bar, and picking your photo editor.
-- **Walk me through everything** adds crop navigation, RAW zoom, library-wide search, merging scenes, the Culling Assistant and writing metadata for your editor.
+- **Walk me through everything** adds crop navigation, RAW zoom, library-wide search, merging scenes, Cull mode and writing metadata for your editor.
 
 ## A quick tour of the main window
 
@@ -52,7 +52,7 @@ You can replay the tour at any time with the **Tutorial** button at the bottom l
 
 On the left:
 
-- **🔬 Analyze Folders…** sends new photos through Kestrel. Start here with a fresh card's worth of photos. See [Analyze a folder of photos](/notes/analyze-a-folder/).
+- **🔬 Analyze Folders…** sends new photos through Kestrel. Start here with a fresh card's worth of photos. See [Analyze a folder of photos](/docs/analyze-a-folder/).
 - **+ 📂 Load Folders…** opens folders Kestrel has already analyzed, so you can browse and cull them. Pick a parent folder (say, your whole "Birding" folder) and Kestrel finds every analyzed folder inside it, so you can search across all your outings at once.
 - Along the bottom: **⚙ Settings**, **Feedback**, **Tutorial** and **💛 Support**.
 
@@ -62,7 +62,7 @@ At the top right, **Sign In** is only needed for Perch and Cloud Compute.
 
 ## Where Kestrel keeps its work
 
-When Kestrel analyzes a folder, it saves its results in a hidden `.kestrel` folder inside that photo folder. Your original photos aren't changed, moved or renamed unless you ask Kestrel to (for example, by moving rejects into a subfolder at the end of culling). [Data & Storage](/notes/data-and-storage/) explains what's inside and how to remove it.
+When Kestrel analyzes a folder, it saves its results in a hidden `.kestrel` folder inside that photo folder. Your original photos aren't changed, moved or renamed unless you ask Kestrel to (for example, by moving rejects into a subfolder at the end of culling). [Data & Storage](/docs/data-and-storage/) explains what's inside and how to remove it.
 
 ## A question you'll see later
 
@@ -70,6 +70,6 @@ After your first analysis finishes, Kestrel asks whether you'd like to share ano
 
 ## Next steps
 
-- [Analyze a folder of photos](/notes/analyze-a-folder/)
-- [Scenes, sharpness and star ratings](/notes/scenes-and-sharpness/)
-- [Choose your bird region](/notes/bird-regions/)
+- [Analyze a folder of photos](/docs/analyze-a-folder/)
+- [Scenes, sharpness and star ratings](/docs/scenes-and-sharpness/)
+- [Choose your bird region](/docs/bird-regions/)

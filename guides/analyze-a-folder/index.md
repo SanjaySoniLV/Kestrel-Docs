@@ -39,7 +39,7 @@ The middle column asks about your photos rather than about settings:
 
 - **What subjects does this shoot contain?** Choose **Birds only**, or **Birds and other wildlife** to also name more than 1,200 kinds of non-bird animals, such as squirrels, deer and bears. Including wildlife adds a little time.
 - **Should Kestrel identify the bird species?** **Yes, identify species** suggests a species for every bird. **No, skip species identification** is faster; finding birds and scoring sharpness work exactly the same either way.
-- **Where were these photos taken?** Narrowing the list of possible species to the place you were birding makes identification more accurate. [Choose your bird region](/notes/bird-regions/) explains the options.
+- **Where were these photos taken?** Narrowing the list of possible species to the place you were birding makes identification more accurate. [Choose your bird region](/docs/bird-regions/) explains the options.
 - **How many subjects should Kestrel analyze in each image?** Kestrel looks at up to this many birds per photo (10 to start with). Lower it for flock shots where you only care about the nearest few birds; each extra bird adds time.
 
 ## 4. More options (you can usually skip these)
@@ -52,7 +52,7 @@ Under **More options** are settings that most people never need to change:
 - **Detection model**: **Accurate (recommended)** is right for almost every shoot. **Fast** finishes sooner but misses distant and partly hidden birds.
 - **Detection confidence** is how sure Kestrel must be that it found an animal. Kestrel suggests **0.15**; higher values miss real birds.
 - **Exposure correction** controls how strongly Kestrel brightens or darkens the bird in its saved crops. **Balanced** suits most photos.
-- **Seconds between shots in one scene** (1 second to start with) and **Start a new scene after a pause of** decide how bursts are grouped. You can change grouping later without re-analyzing; see [Scenes, sharpness and star ratings](/notes/scenes-and-sharpness/).
+- **Seconds between shots in one scene** (1 second to start with) and **Start a new scene after a pause of** decide how bursts are grouped. You can change grouping later without re-analyzing; see [Scenes, sharpness and star ratings](/docs/scenes-and-sharpness/).
 - **Thumbnail width** and **Thumbnail JPEG compression** set the size and quality of the preview images Kestrel saves in the `.kestrel` folder.
 
 ## 5. Choose where to run it
@@ -82,7 +82,7 @@ Folders that are already fully analyzed are skipped, so you can't lose your work
 
 You don't need to re-analyze to:
 
-- change the species region (use **Re-score species**, see [Choose your bird region](/notes/bird-regions/)),
+- change the species region (use **Re-score species**, see [Choose your bird region](/docs/bird-regions/)),
 - regroup scenes, or fix a wrong camera clock (both are under **Folder Actions → Change Settings…**),
 - switch star-rating strictness (in **Settings**).
 
@@ -90,4 +90,4 @@ Folders analyzed with an older version of Kestrel show an **✨ Upgrade to 3.0**
 
 ## Which photos can Kestrel read?
 
-RAW files from most cameras (including `.CR2`, `.CR3`, `.NEF`, `.ARW`, `.DNG`, `.ORF`, `.RW2`, `.RAF` and `.PEF`), plus JPEG, PNG and TIFF. RAW files give the most accurate sharpness scores. Nikon's High Efficiency RAW setting isn't supported yet; see [Nikon High Efficiency RAW Files](/notes/nikon-unsupported-raws/).
+RAW files from most cameras (including `.CR2`, `.CR3`, `.NEF`, `.ARW`, `.DNG`, `.ORF`, `.RW2`, `.RAF` and `.PEF`), plus JPEG, PNG and TIFF. RAW files give the most accurate sharpness scores. Nikon's High Efficiency RAW setting isn't supported yet; see [Nikon High Efficiency RAW Files](/docs/nikon-unsupported-raws/).

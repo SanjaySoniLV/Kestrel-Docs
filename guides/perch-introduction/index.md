@@ -35,7 +35,7 @@ The same account works for Perch, Cloud Compute and sending feedback from your a
 3. Once you're signed in, the window shows the scenes that will be uploaded. Use **Include all** and **Exclude all**, or click individual scenes, to choose what goes up.
 4. Work through **Before you upload**:
    - **Check the capture time** of the first photo. If your camera clock was wrong, click **Adjust Capture Time** so the timeline shows the right times of day.
-   - **Review your culling.** **Don't upload rejected images** is ticked to start with. If you haven't culled yet, **Open Culling Assistant** is right there.
+   - **Review your culling.** **Don't upload rejected images** is ticked to start with. If you haven't culled yet, **Enter Cull mode** is right there.
    - Check the totals: scenes, images and size. **Perch Usage** shows how much of your storage this will use.
 5. Click **📤 Upload**.
 

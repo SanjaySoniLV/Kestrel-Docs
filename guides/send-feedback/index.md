@@ -34,7 +34,7 @@ You don't need to be technical. A few plain sentences help most:
 - **Include recent analysis logs (last 3 runtime sessions)** attaches Kestrel's own log files from your last three times using the app. It's ticked for you when you choose **Bug Report**, and it's the single most useful thing for tracking down a problem. Before the logs leave your computer, Kestrel replaces your computer user name in any file paths with `[REDACTED]`. Folder and file names further along a path can still appear, so untick the box if those are private.
 - **Attach screenshot** lets you pick an image file to include: a PNG, JPEG or WebP under 10 MB. A screenshot of an error message or of something that looks wrong is very helpful.
 - **Case reference (if we gave you one)**: if you've already been in touch and got a reference like **K-1042**, add it so your new message is matched with the earlier one.
-- **Send as my account** sends the report from your Project Kestrel account, so I can reply to you and keep your logs and screenshot together with your report. You need to be [signed in](/notes/perch-introduction/) to use it. Otherwise the report is anonymous, and the only way I can reply is the email address you typed, if any.
+- **Send as my account** sends the report from your Project Kestrel account, so I can reply to you and keep your logs and screenshot together with your report. You need to be [signed in](/docs/perch-introduction/) to use it. Otherwise the report is anonymous, and the only way I can reply is the email address you typed, if any.
 
 After sending, Kestrel shows a short confirmation. If it gives you a case reference, note it down.
 

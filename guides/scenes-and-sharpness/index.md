@@ -20,7 +20,7 @@ Grouping by scene means you compare like with like. Instead of judging 40 nearly
 
 ![The timeline: scenes from one folder grouped by time of day, each card showing the species, the best quality score and the number of photos](timeline.png)
 
-Each folder you load gets a header with its name, how many scenes it has, and buttons for **Folder Actions**, **Open Culling Assistant** and **Share with Perch**. Below it, scenes are laid out by date and time of day.
+Each folder you load gets a header with its name, how many scenes it has, and buttons for **Folder Actions**, **Enter Cull mode** and **Share with Perch**. Below it, scenes are laid out by date and time of day.
 
 Every scene card shows:
 
@@ -95,5 +95,5 @@ Changing the profile takes effect straight away for every loaded folder. There's
 
 ## Next steps
 
-- Sort a whole folder into keepers and rejects with the [Culling Assistant](/notes/culling-assistant/).
-- Get your ratings into Lightroom, darktable or Capture One: [Understanding XMP Metadata](/notes/metadata-help/).
+- Sort a whole folder into keepers and rejects with [Cull mode](/docs/cull-mode/).
+- Get your ratings into Lightroom, darktable or Capture One: [Understanding XMP Metadata](/docs/metadata-help/).
