@@ -19,10 +19,10 @@ their camera and their birds, but has never opened Kestrel.
 ## Accuracy
 
 - **Check every label in the app.** Write button and menu names exactly as they appear, in
-  **bold**, including the symbol if the button has one: **🔬 Analyze Folders…**, **⋯ Folder Actions →
-  Change Settings…**. The source of truth is the app's own interface (`visualizer.html`,
-  `culling.html` and `js/*.js` in the app repository).
-- Use **→** for a path through menus: **Settings → Species & Region**.
+  **bold**, without icons: **Analyze folders…**, **Folder Actions → Folder settings…**. The source of
+  truth is the app's own interface (`visualizer.html` and `js/*.js` in the app repository), and its
+  word list (`WORD_LIST.md`) for the names of things: Accept, Reject, Quality, Scene, Cull mode.
+- Use **→** for a path through menus: **Settings → Species**.
 - Keep the app's spelling of "analyze", "color label" and so on when quoting a label, even though
   the surrounding text can use either spelling consistently. This guide uses US spelling.
 - If a feature differs between Windows and Mac, say so where it matters, with the Mac key in
@@ -33,9 +33,9 @@ their camera and their birds, but has never opened Kestrel.
 
 ## Shape of a page
 
-1. **Title**: what the reader wants to do, in Title Case. "Choose Your Bird Region", not
-   "Region Settings".
-2. **Lead paragraph**: one or two sentences on why this matters. Field Notes shows it larger.
+1. **Title**: what the reader wants to do, in sentence case. "Choose your bird region", not
+   "Region settings".
+2. **Lead paragraph**: one or two sentences on why this matters.
 3. **Steps**, numbered when order matters. Start each with the action: "Click **Save**."
 4. **What to know**: limits, gotchas, what's kept and what's changed.
 5. **Next steps**: two or three links, at most.
@@ -48,10 +48,10 @@ no more than one or two per page.
 
 - Use a screenshot when it saves words: a window with several parts, or something hard to find.
   Not for a single button.
-- Every screenshot needs alt text that says what it shows: "The Change Settings window for one
-  folder, showing the Species detection region list and a Re-score species button".
-- Only rendered screenshots with placeholder data (see the README). Never a screenshot of your own
-  library: it can show folder names, file paths, your user name, your email address or your
+- Every screenshot needs alt text that says what it shows: "Folder settings for one folder,
+  showing the Species region and a Re-score species button".
+- Use the screenshot renderer with the demo photo sets (see the README). Never a screenshot of your
+  own library: it can show folder names, file paths, your user name, your email address or your
   location.
 - Put the screenshot right after the sentence that introduces it.
 
@@ -69,6 +69,6 @@ This repository is public.
 ## Markdown
 
 - Plain Markdown only. No Obsidian syntax (`[[links]]`, `![[embeds]]`, `> [!note]`).
-- Links to other pages use the site address: `/notes/<slug>/`. Don't link to heading anchors.
+- Links to other pages use the site address: `/docs/<slug>/`. Don't link to heading anchors.
 - Keyboard keys: `<kbd>Space</kbd>`. File and folder names: `` `.kestrel` ``.
 - One `#`-level heading is added by the site from `title`, so start sections at `##`.

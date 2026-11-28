@@ -112,7 +112,19 @@ function installBridgeStub(data) {
     read_image_file: (rel, root) => {
       const key = String(rel).replace(/\\/g, '/');
       const b64 = images[key];
-      return b64 ? { success: true, data: b64, mime: 'image/jpeg' } : { success: false, data: '', mime: '' };
+      if (b64) return { success: true, data: b64, mime: 'image/jpeg' };
+      const f = folderFor(root);
+      if (!f || !folders[f].sample) return { success: false, data: '', mime: '' };
+      // Sample sets: fetch the real JPEG from the screenshot server.
+      return fetch(`/__samples/${folders[f].sample}/${key.replace(/^\/+/, '')}`)
+        .then((r) => (r.ok ? r.arrayBuffer() : Promise.reject(new Error('missing'))))
+        .then((buf) => {
+          let s = '';
+          const u = new Uint8Array(buf);
+          for (let i = 0; i < u.length; i += 0x8000) s += String.fromCharCode.apply(null, u.subarray(i, i + 0x8000));
+          return { success: true, data: btoa(s), mime: 'image/jpeg' };
+        })
+        .catch(() => ({ success: false, data: '', mime: '' }));
     },
     list_subfolders: (p) => {
       const norm = String(p).replace(/\\/g, '/');

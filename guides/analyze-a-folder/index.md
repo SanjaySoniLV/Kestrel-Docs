@@ -1,93 +1,81 @@
 ---
-title: "Analyze a Folder of Photos"
-date: 2026-11-26
-section: guides
-tags: [Desktop]
-excerpt: "Pick the folders from your outing, answer a few questions about the shoot, and let Kestrel find, rank and identify the birds."
-draft: true
+title: "Analyze a folder"
+checked: "7.3.0"
+updated: 2026-11-28
 topic: analyzing
-order: 20
+order: 1
+excerpt: "Pick the folders from your outing, answer three questions about the shoot, and choose where it runs. Kestrel finds the birds, scores them, suggests species and groups bursts into scenes."
 ---
-Analysis is where Kestrel does its work: it finds every bird in every photo, scores how sharp each one is, suggests a species, and groups your bursts into scenes. You do this once per folder. After that, the folder opens in seconds.
+Analysis is where Kestrel does its work. For every photo it finds each bird, scores how sharp it is, suggests a species, and groups your bursts into scenes. You do this once per folder. After that, the folder opens in seconds.
 
-## 1. Open the Analyze Folders window
+Click **Analyze folders…** at the top left. The window has three steps, shown at the top: **1 Folders**, **2 Settings** and **3 Run**. Press <kbd>Enter</kbd> to move to the next step.
 
-Click **🔬 Analyze Folders…** at the top left. The window has three columns: the folders on the left, your settings in the middle, and a preview of the job on the right.
+## 1. Folders
 
-![The Analyze Folders window with one folder ticked, the Review settings questions in the middle and the job preview on the right](analyze-folders-dialog.png)
+![Step 1 of the Analyze folders window: a tree of four folders with photo counts, one ticked, and "83 photos to analyze" at the bottom](step-1-folders.webp)
 
-## 2. Choose your folders
+Click **Add folders…** and pick a folder. Pick a single outing, or a parent folder that holds many; Kestrel shows every folder inside it as a tree. Your recent folders appear as chips above the tree.
 
-Click **+ 📂 Add Folders…** and pick a folder. You can pick a single outing, or a parent folder that holds many outings; Kestrel shows every folder inside it as a tree.
+Tick the folders to analyze. Each shows how many of its photos are done, for example **0/36**. The dots say where each folder stands (click the ⓘ next to the heading for the key):
 
-Tick the folders you want to analyze. Each one shows how many photos it holds and how many are already done (for example **0/36**). The colored dots tell you where each folder stands:
+- filled: already analyzed,
+- half-filled: partly analyzed,
+- empty: not analyzed yet,
+- grey: not ticked,
+- red: some photos failed last time.
 
-| Dot | Meaning |
-|---|---|
-| Solid | Done: every photo has been analyzed |
-| Half-filled | Partial: some photos are done, some aren't |
-| Outline | Not started yet |
-| Grey outline | Not queued (not ticked) |
-| Red | Errored: some photos couldn't be read |
-| Faint dot | No photos in this folder |
+A partly analyzed folder picks up where it left off. Photos already done aren't redone.
 
-Folders that are partly done pick up where they left off. Photos that were already analyzed aren't redone.
+## 2. Settings
 
-## 3. Answer the questions about your shoot
+![Step 2: three questions about the shoot, which subjects, whether to identify species and where, and how many subjects per photo](step-2-settings.webp)
 
-The middle column asks about your photos rather than about settings:
+Three questions about the shoot:
 
-- **What subjects does this shoot contain?** Choose **Birds only**, or **Birds and other wildlife** to also name more than 1,200 kinds of non-bird animals, such as squirrels, deer and bears. Including wildlife adds a little time.
-- **Should Kestrel identify the bird species?** **Yes, identify species** suggests a species for every bird. **No, skip species identification** is faster; finding birds and scoring sharpness work exactly the same either way.
-- **Where were these photos taken?** Narrowing the list of possible species to the place you were birding makes identification more accurate. [Choose your bird region](/notes/bird-regions/) explains the options.
-- **How many subjects should Kestrel analyze in each image?** Kestrel looks at up to this many birds per photo (10 to start with). Lower it for flock shots where you only care about the nearest few birds; each extra bird adds time.
+- **What subjects does this shoot contain?** **Birds only**, or **Birds and other wildlife** to also name mammals and other animals, such as squirrels, deer and bears. Wildlife adds a little time.
+- **Should Kestrel identify the bird species?** **Yes, identify species**, or **No, skip it**, which is faster. Finding birds and scoring them works the same either way. If you say yes, **Where were these photos taken?** narrows the species to the right part of the world. See [Choose your bird region](/docs/bird-regions/).
+- **How many subjects should Kestrel analyze in each photo?** Up to 10 to start with. Lower it for flock shots where you only care about the nearest few birds; each extra bird adds time.
 
-## 4. More options (you can usually skip these)
+Everything else is under **All settings**. You rarely need it, and a dot marks any option you have changed from the recommended value:
 
-Under **More options** are settings that most people never need to change:
+- **Use the GPU when available** speeds things up on most computers. Turn it off if analysis is unstable. See [Make analysis faster](/docs/faster-analysis/).
+- **Photos to load ahead** keeps analysis moving. Lower it if your computer feels sluggish while Kestrel works.
+- **Retry failed photos** tries again on photos that failed last time.
+- **Detection model**: **Accurate (recommended)** suits almost every shoot. **Fast** finishes sooner but misses distant and partly hidden birds.
+- **Detection confidence** is how sure Kestrel must be that it found an animal. Kestrel recommends 0.15; higher values miss real birds.
+- **Exposure correction** is how far Kestrel may brighten or darken the bird in its crops: **Lenient** (±3 stops), **Balanced** (±5) or **Aggressive** (±8).
+- **Seconds between shots in one scene** and **Start a new scene after a pause of** decide how bursts are grouped. You can regroup later without analyzing again; see [Fix scenes and capture times](/docs/fix-scenes/).
+- **Thumbnail size** and **Thumbnail JPEG quality** set the size of the previews Kestrel saves.
 
-- **Use GPU when available** lets Kestrel use your graphics card to speed things up. Turn it off if analysis is unstable on your computer.
-- **Photos to load ahead** (1 to 5) keeps analysis moving. Lower it if your computer feels sluggish while Kestrel works.
-- **Re-attempt errored images** tries again on any photo that failed last time.
-- **Detection model**: **Accurate (recommended)** is right for almost every shoot. **Fast** finishes sooner but misses distant and partly hidden birds.
-- **Detection confidence** is how sure Kestrel must be that it found an animal. Kestrel suggests **0.15**; higher values miss real birds.
-- **Exposure correction** controls how strongly Kestrel brightens or darkens the bird in its saved crops. **Balanced** suits most photos.
-- **Seconds between shots in one scene** (1 second to start with) and **Start a new scene after a pause of** decide how bursts are grouped. You can change grouping later without re-analyzing; see [Scenes, sharpness and star ratings](/notes/scenes-and-sharpness/).
-- **Thumbnail width** and **Thumbnail JPEG compression** set the size and quality of the preview images Kestrel saves in the `.kestrel` folder.
+## 3. Run
 
-## 5. Choose where to run it
+![Step 3: This computer, about 5 minutes on your GPU, and Cloud Compute, as fast as 2 minutes, side by side, with what will happen to each folder](step-3-run.webp)
 
-At the bottom right, pick a destination:
+Choose where it runs. Each choice shows an estimated time:
 
-- **💻 Local Analysis** runs on your computer, for free.
-- **☁ Cloud Analysis** uploads the photos to Project Kestrel's cloud so your computer is free for other things. This is the paid [Cloud Compute](/cloud) add-on and needs you to sign in.
+- **This computer** is free. Your computer stays busy until it finishes, at about five seconds a photo on a typical laptop.
+- **Cloud Compute** uploads the photos and frees up your computer. It's a paid add-on and needs you to sign in. **Test my upload speed** improves its estimate. See [Analyze in the cloud with Cloud Compute](/docs/cloud-compute/).
 
-The summary above shows how many images and folders you've queued. Then click **➕ Add to Local Analysis Queue**.
+**What will happen** lists each folder and what Kestrel will do with it. Then click **Analyze N folders**.
 
-## 6. While it runs
+## While it runs
 
-A small **🔬 Analysis Queue** panel appears at the bottom of the window with progress for each folder. From there you can:
+The **Analysis Queue** panel at the bottom of the window shows each folder's progress. **Pause** and resume, **Live** to watch each photo being analyzed, or **Cancel** what's left.
 
-- **Pause** and resume.
-- Open **Live** to watch Kestrel's detections as each photo is processed.
-- **Cancel** the remaining work.
-
-You can keep browsing other folders while Kestrel works. If nothing else is open, the folder being analyzed appears on its own as soon as it starts.
-
-How long it takes depends on your computer, the number of photos, and how many birds are in each one. Big batches are a good job to leave running overnight.
+You can browse other folders while Kestrel works. A big batch is a good job to leave running overnight.
 
 ## Analyzing a folder again
 
-Folders that are already fully analyzed are skipped, so you can't lose your work by accident. If you really want to start a folder over (for example, after changing the detection settings), tick **Re-analyze fully-analyzed folders** in the summary. Kestrel will ask you to confirm with **Erase data & analyze**, because this **erases your ratings, culling decisions and scene names** for those folders.
+Folders that are already done are skipped, so you can't lose your work by accident. To start one over, tick **Also analyze folders that are already done** in step 3. This erases the folder's ratings, decisions and scene names, so Kestrel asks you to confirm with **Erase data & analyze**.
 
-You don't need to re-analyze to:
+You usually don't need to. Without analyzing again you can:
 
-- change the species region (use **Re-score species**, see [Choose your bird region](/notes/bird-regions/)),
-- regroup scenes, or fix a wrong camera clock (both are under **Folder Actions → Change Settings…**),
-- switch star-rating strictness (in **Settings**).
+- change the species region: **Re-score species**, see [Choose your bird region](/docs/bird-regions/),
+- regroup scenes or fix a wrong camera clock: see [Fix scenes and capture times](/docs/fix-scenes/),
+- make the star ratings stricter or more generous: see [Scenes, Quality and star ratings](/docs/scenes-and-sharpness/).
 
-Folders analyzed with an older version of Kestrel show an **✨ Upgrade to 3.0** button in their header. Upgrading reuses the crops Kestrel already saved, so it's much quicker than starting over, and it keeps your ratings, culls and tags.
+Folders analyzed with an older version of Kestrel can be upgraded instead, from **Folder Actions → Upgrade to Analysis Version 3.0…**. Upgrading reuses the crops Kestrel already saved, so it's much quicker, and it keeps your ratings, decisions and tags.
 
 ## Which photos can Kestrel read?
 
-RAW files from most cameras (including `.CR2`, `.CR3`, `.NEF`, `.ARW`, `.DNG`, `.ORF`, `.RW2`, `.RAF` and `.PEF`), plus JPEG, PNG and TIFF. RAW files give the most accurate sharpness scores. Nikon's High Efficiency RAW setting isn't supported yet; see [Nikon High Efficiency RAW Files](/notes/nikon-unsupported-raws/).
+RAW files from almost every camera, plus JPEG, PNG and TIFF. See [Cameras and RAW files](/docs/cameras-and-raw/).

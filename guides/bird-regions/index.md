@@ -1,12 +1,10 @@
 ---
-title: "Choose Your Bird Region"
-date: 2026-11-26
-section: guides
-tags: [Desktop]
-excerpt: "Tell Kestrel where you go birding so it picks species from the right part of the world, and re-score a folder if you shot it somewhere else."
-draft: true
-topic: species-and-regions
-order: 40
+title: "Choose your bird region"
+checked: "7.3.0"
+updated: 2026-11-28
+topic: analyzing
+order: 2
+excerpt: "Tell Kestrel where you photograph birds, so its species suggestions come from the right part of the world, and fix a folder analyzed with the wrong region."
 ---
 Kestrel can name birds from the world's roughly 11,000 species. That's a lot of look-alikes. If you photographed a gull in Ohio, you don't want Kestrel weighing up gulls that only live in Japan. Telling Kestrel **where you were** narrows the list, and that makes its suggestions noticeably more accurate.
 
@@ -18,11 +16,11 @@ There are three places to set this, and they work together:
 
 ## 1. Set your default regions
 
-Open **⚙ Settings** and scroll to **Species & Region**.
+Open **Settings** and choose **Species**. The first-run tutorial asks the same question, so this may already be set.
 
-![Settings, Species & Region section: a list of Bird Regions with North America ticked, and a Show scientific names option](settings-species-and-region.png)
+![Settings, Species section: a list of Bird regions with North America ticked, and a Show scientific names switch](settings-species.webp)
 
-Under **Bird Regions**, tick the places you usually bird. North America is ticked to start with. Tick more than one if you split your time; Kestrel uses all the species from every region you tick. Then click **Save**.
+Under **Bird regions**, tick the places you usually bird. North America is ticked to start with. Tick more than one if you split your time; Kestrel uses all the species from every region you tick. Then click **Save**.
 
 The regions follow the broad zones bird checklists use:
 
@@ -43,42 +41,39 @@ While you're here, **Show scientific names** adds the Latin name under each spec
 
 ## 2. Choose a region for one batch
 
-Back from a trip? You don't need to change your defaults. In **🔬 Analyze Folders…**, the question **Where were these photos taken?** sits right under the species question.
+Back from a trip? You don't need to change your defaults. In **Analyze folders…**, step **2 Settings** asks **Where were these photos taken?**, right under the species question.
 
-![The Analyze Folders questions, including "Where were these photos taken?" set to My default regions](analyze-where-taken.png)
+![The question "Where were these photos taken?" set to My default regions (North America)](analyze-where-taken.webp)
 
 Pick one of:
 
 - **My default regions**: whatever you ticked in Settings (shown in brackets).
 - A single region from the **One region** list.
 - **Several regions…** to tick a few, for example a trip that crossed from Mexico into Texas.
-- **Global — all world birds**: no narrowing at all. Useful when you're not sure, but expect a few more mix-ups between similar species from different continents.
+- **Global, all world birds**: no narrowing at all. Useful when you're not sure, but expect a few more mix-ups between similar species from different continents.
 
 The choice applies to every folder in that batch, and Kestrel remembers it for each folder.
 
-If you picked **No, skip species identification**, this question is hidden, because there's nothing to narrow down.
+If you picked **No, skip it** for species, this question is hidden, because there's nothing to narrow down.
 
 ## 3. Re-score a folder you've already analyzed
 
 Analyzed your Costa Rica trip with North America selected? You can fix it without starting over.
 
-1. Load the folder, then click **⋯ Folder Actions** in its header and choose **Change Settings…**.
-
-   ![The Folder Actions menu, open, listing Open in File Explorer, Write Photo Metadata, Change Settings… and Clear Kestrel Analysis Data](folder-actions-menu.png)
-
-2. Under **Species detection region**, you'll see the region the folder was analyzed with. Pick the right one from the list (or **Several regions…**, or **Global — all world birds**).
+1. Load the folder, then click **Folder Actions** in its header and choose **Folder settings…**.
+2. Under **Species**, **Species region** shows the region the folder was analyzed with. Pick the right one from the list (or **Several regions…**, or **Global**).
 3. Click **Re-score species** and confirm.
 
-![The Change Settings window for one folder, showing folder info, the Species detection region list and a Re-score species button](change-settings-dialog.png)
+![Folder settings for one folder: photo and scene counts at the top, then the Species region with a Re-score species button](folder-settings.webp)
 
 Re-scoring is quick because Kestrel reuses what it saved during analysis. Your photos aren't analyzed again. When it finishes, Kestrel tells you how many names changed.
 
 Some things are left alone on purpose:
 
-- **Species you corrected by hand, and tags on scenes you've marked as reviewed**, are kept.
+- **Species you corrected by hand, and scenes where you clicked Confirm species**, are kept.
 - **Non-bird wildlife** isn't changed.
 
-If the button is greyed out, the note under it says why. The usual reasons are that species identification was turned off when the folder was analyzed, or that the folder was analyzed with an older version of Kestrel. In that case, use **✨ Upgrade to 3.0** in the folder's header first, then re-score.
+If the button is greyed out, the note under it says why. The usual reasons are that species identification was turned off when the folder was analyzed, or that the folder was analyzed with an older version of Kestrel. In that case, choose **Folder Actions → Upgrade to Analysis Version 3.0…** first, then re-score.
 
 ## Tips
 

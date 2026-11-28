@@ -1,86 +1,80 @@
 # Contents
 
-Every guide, grouped by topic in reading order. ✏️ = drafted in this repo (`draft: true`).
-↗ = already on Field Notes, linked rather than copied. ☐ = planned, not written yet.
+Every page, grouped as the website's docs sidebar groups them, in reading order. Each page is published at `projectkestrel.org/docs/<slug>/`. "Checked" is the app version the page was last checked against.
 
-The address of each page on the website is `projectkestrel.org/notes/<slug>/`.
+This file lists what exists. Regenerate the tables when you add, move or rename a page.
 
 ## Getting started
 
-| | Page | Slug |
+| Page | Slug | Checked |
 |---|---|---|
-| ✏️ | [Install Kestrel and Take a First Look](guides/install-and-first-run/index.md) | `install-and-first-run` |
-| ↗ | Project Kestrel on the Apple App Store | `app-store-release` |
-| ↗ | Retiring the Traditional Windows Installer | `windows-installer-retirement` |
-| ☐ | A tour of the main window and the timeline | `main-window-tour` |
+| [Install Kestrel and take a first look](guides/getting-started/index.md) | `getting-started` | 7.3.0 |
+| [How Kestrel fits into my workflow](guides/workflow/index.md) | `workflow` | 7.3.0 |
+| [A tour of the main window](guides/main-window/index.md) | `main-window` | 7.3.0 |
 
 ## Analyzing photos
 
-| | Page | Slug |
+| Page | Slug | Checked |
 |---|---|---|
-| ✏️ | [Analyze a Folder of Photos](guides/analyze-a-folder/index.md) | `analyze-a-folder` |
-| ↗ | Nikon High Efficiency RAW Files | `nikon-unsupported-raws` |
-| ☐ | Upgrading older folders to analysis version 3.0 | `upgrade-to-3` |
-| ☐ | Faster analysis: GPU options and Enhanced GPU performance | `gpu-and-speed` |
-| ☐ | Finding other wildlife, not just birds | `wildlife-mode` |
+| [Analyze a folder](guides/analyze-a-folder/index.md) | `analyze-a-folder` | 7.3.0 |
+| [Choose your bird region](guides/bird-regions/index.md) | `bird-regions` | 7.3.0 |
+| [Make analysis faster](guides/faster-analysis/index.md) | `faster-analysis` | 7.3.0 |
+| [Cameras and RAW files](guides/cameras-and-raw/index.md) | `cameras-and-raw` | 7.3.0 |
+| [Nikon High Efficiency RAW files](guides/nikon-unsupported-raws/index.md) | `nikon-unsupported-raws` | – |
 
-## Reviewing and culling
+## Reviewing
 
-| | Page | Slug |
+| Page | Slug | Checked |
 |---|---|---|
-| ✏️ | [Scenes, Sharpness and Star Ratings](guides/scenes-and-sharpness/index.md) | `scenes-and-sharpness` |
-| ✏️ | [Cull a Folder with the Culling Assistant](guides/culling-assistant/index.md) | `culling-assistant` |
-| ↗ | Understanding XMP Metadata | `metadata-help` |
-| ☐ | Smart search: find photos by species or by describing them | `smart-search` |
-| ☐ | Merging, splitting and regrouping scenes | `fix-scenes` |
-| ☐ | Fixing a wrong camera clock (Adjust Capture Time) | `adjust-capture-time` |
+| [Scenes, Quality and star ratings](guides/scenes-and-sharpness/index.md) | `scenes-and-sharpness` | 7.3.0 |
+| [The scene viewer](guides/scene-viewer/index.md) | `scene-viewer` | 7.3.0 |
+| [Fix scenes and capture times](guides/fix-scenes/index.md) | `fix-scenes` | 7.3.0 |
+| [Find photos with smart search](guides/smart-search/index.md) | `smart-search` | 7.3.0 |
 
-## Species and regions
+## Culling
 
-| | Page | Slug |
+| Page | Slug | Checked |
 |---|---|---|
-| ✏️ | [Choose Your Bird Region](guides/bird-regions/index.md) | `bird-regions` |
-| ☐ | Correcting species tags and marking scenes as reviewed | `species-tags` |
+| [Cull a folder with Cull mode](guides/cull-mode/index.md) | `cull-mode` | 7.3.0 |
+| [Culling history and undo](guides/culling-history/index.md) | `culling-history` | 7.3.0 |
+| [Keyboard shortcuts and one-handed culling](guides/keyboard-shortcuts/index.md) | `keyboard-shortcuts` | 7.3.0 |
+| [Send your picks to Lightroom or another editor](guides/metadata-help/index.md) | `metadata-help` | 7.3.0 |
 
-## Perch
+## Settings and data
 
-| | Page | Slug |
+| Page | Slug | Checked |
 |---|---|---|
-| ✏️ | [Share an Outing with Perch](guides/perch-introduction/index.md) | `perch-introduction` |
-| ☐ | Perch Groups: one timeline for a shared outing | `perch-groups` |
-| ☐ | Who can see my perch? Visibility and invitations | `perch-privacy` |
+| [Settings, section by section](guides/settings/index.md) | `settings` | 7.3.0 |
+| [Where Kestrel keeps your data](guides/data-and-storage/index.md) | `data-and-storage` | 7.3.0 |
+| [Your account](guides/your-account/index.md) | `your-account` | 7.3.0 |
 
-## Cloud Compute
+## Cloud Compute and Perch
 
-| | Page | Slug |
+| Page | Slug | Checked |
 |---|---|---|
-| ☐ | Analyze in the cloud with Cloud Compute | `cloud-compute-start` |
-
-## Account
-
-| | Page | Slug |
-|---|---|---|
-| ☐ | Signing in, managing and deleting your account | `your-account` |
+| [Analyze in the cloud with Cloud Compute](guides/cloud-compute/index.md) | `cloud-compute` | 7.3.0 |
+| [Cloud Compute plans and your photos](guides/cloud-compute-plans/index.md) | `cloud-compute-plans` | 7.3.0 |
+| [Share an outing with Perch](guides/perch-introduction/index.md) | `perch-introduction` | 7.3.0 |
+| [Who can see your perch](guides/perch-sharing/index.md) | `perch-sharing` | 7.3.0 |
+| [Customize your perch](guides/perch-customize/index.md) | `perch-customize` | 7.3.0 |
 
 ## Troubleshooting
 
-| | Page | Slug |
+| Page | Slug | Checked |
 |---|---|---|
-| ✏️ | [Send Feedback, a Bug Report or Your Logs](guides/send-feedback/index.md) | `send-feedback` |
-| ↗ | Data & Storage (to be migrated, see README) | `data-and-storage` |
-| ↗ | Troubleshooting (to be rewritten, see README) | `troubleshooting` |
-| ↗ | Settings (to be rewritten, see README) | `settings` |
-| ☐ | "Repair Kestrel Data": when photos and analysis no longer match | `repair-kestrel-data` |
+| [Troubleshooting and feedback](guides/troubleshooting/index.md) | `troubleshooting` | 7.3.0 |
 
-## FAQ
+## Questions
 
-| | Page | Slug |
+| Page | Slug | Checked |
 |---|---|---|
-| ✏️ | [Frequently Asked Questions](guides/kestrel-faq/index.md) | `kestrel-faq` |
+| [Frequently asked questions](guides/faq/index.md) | `faq` | 7.3.0 |
+
+The website also generates a **Release history** page (`/docs/release-history/`) from its changelog posts. It has no source file here.
 
 ## For writers
 
-- [README.md](README.md): structure, frontmatter, screenshots, merging into Field Notes
+- [README.md](README.md): structure, frontmatter, screenshots, publishing
 - [STYLE_GUIDE.md](STYLE_GUIDE.md): voice and wording
 - [CONTRIBUTING.md](CONTRIBUTING.md): how to suggest a change
 - [templates/guide.md](templates/guide.md): a blank page
