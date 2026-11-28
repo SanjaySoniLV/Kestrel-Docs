@@ -4,7 +4,6 @@ date: 2026-11-26
 section: guides
 tags: [Desktop, Perch, Cloud Compute]
 excerpt: "Short answers to the questions people ask most about Project Kestrel: cost, privacy, cameras, accuracy and how it fits with your photo editor."
-draft: true
 topic: faq
 order: 90
 ---

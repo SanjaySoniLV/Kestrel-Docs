@@ -4,7 +4,6 @@ date: 2026-11-26
 section: guides
 tags: [Desktop]
 excerpt: "Pick the folders from your outing, answer a few questions about the shoot, and let Kestrel find, rank and identify the birds."
-draft: true
 topic: analyzing
 order: 20
 ---

@@ -4,164 +4,106 @@ How-to guides for [Project Kestrel](https://projectkestrel.org), the free, open-
 that finds the birds in your photos, groups bursts into scenes, ranks photos by sharpness and
 suggests species, plus its optional add-ons, Perch and Cloud Compute.
 
-These pages are written for birders and photographers, not developers. They describe what the app
-does **today**, using the exact button and menu names you see on screen.
+These pages are for birders and photographers, not developers. They describe what the app does
+today, using the button and menu names you see on screen. Pages marked ↗ live on
+[Field Notes](https://projectkestrel.org/notes/) and are linked rather than copied.
 
-Everything here is plain Markdown. The pages are written to drop straight into the **Field Notes**
-section of projectkestrel.org, which turns Markdown into the site's HTML pages (see
-[How this merges into Field Notes](#how-this-merges-into-field-notes)).
+## Contents
 
-> **Status:** early drafts. Every page is marked `draft: true`, so none of them will be published
-> until someone reviews it and removes that line.
+### Getting started
 
-## What's here
+- [Install Kestrel and Take a First Look](guides/install-and-first-run/index.md): get Kestrel onto
+  your Windows PC or Mac, open it for the first time, and find your way around the main window.
+- ↗ [Project Kestrel on the Apple App Store](https://projectkestrel.org/notes/app-store-release/)
+- ↗ [Retiring the Traditional Windows Installer](https://projectkestrel.org/notes/windows-installer-retirement/)
 
-```
-README.md            this file
-CONTENTS.md          the table of contents: every page, grouped by topic, plus planned pages
-STYLE_GUIDE.md       how to write a page: voice, wording, screenshots
-CONTRIBUTING.md      how to suggest a change
-templates/
-  guide.md           a blank page to copy
-guides/
-  <slug>/
-    index.md         one guide page
-    *.png            its screenshots, beside it
-tools/
-  screenshots/       the script that renders the screenshots from the app's own HTML
-```
+### Analyzing photos
 
-Start with [CONTENTS.md](CONTENTS.md) to see the pages and how they're grouped.
+- [Analyze a Folder of Photos](guides/analyze-a-folder/index.md): pick the folders from your
+  outing, answer a few questions about the shoot, and let Kestrel find, rank and identify the birds.
+- ↗ [Nikon High Efficiency RAW Files](https://projectkestrel.org/notes/nikon-unsupported-raws/)
 
-## How to write a page
+### Reviewing and culling
 
-1. Copy `templates/guide.md` to `guides/<slug>/index.md`. The folder name is the page's address:
-   `guides/bird-regions/index.md` becomes `projectkestrel.org/notes/bird-regions/`. Use short,
-   lowercase words joined by hyphens, and check the slug isn't already used on Field Notes (see
-   [Existing Field Notes guides](#existing-field-notes-guides)).
-2. Fill in the frontmatter (below) and write the page. Read [STYLE_GUIDE.md](STYLE_GUIDE.md) first.
-3. Put screenshots in the same folder and reference them by file name: `![What it shows](file.png)`.
-4. Add the page to [CONTENTS.md](CONTENTS.md).
-5. Leave `draft: true` in place until the page has been checked against the app.
+- [Scenes, Sharpness and Star Ratings](guides/scenes-and-sharpness/index.md): how Kestrel groups
+  bursts into scenes, scores sharpness, and turns those scores into star ratings you can adjust.
+- [Cull a Folder with the Culling Assistant](guides/culling-assistant/index.md): sort an outing
+  into keepers and rejects with a few rules, adjust by hand, then hand the result to your editor.
+- ↗ [Understanding XMP Metadata](https://projectkestrel.org/notes/metadata-help/)
 
-### Frontmatter reference
+### Species and regions
 
-Every page starts with a YAML block. The first group of fields is exactly what the Field Notes
-build reads; the build stops with an error if a required field is missing or a value isn't allowed.
+- [Choose Your Bird Region](guides/bird-regions/index.md): tell Kestrel where you go birding so it
+  picks species from the right part of the world, and re-score a folder shot somewhere else.
 
-```yaml
----
-title: "Choose Your Bird Region"   # required. Title Case, as on the existing guides.
-date: 2026-11-26                    # required. YYYY-MM-DD. The date the page was written or last
-                                    #   substantially rewritten.
-section: guides                     # required. Always "guides" in this repo.
-tags: [Desktop]                     # required, at least one. Allowed: Desktop, Perch, Cloud Compute,
-                                    #   Milestone, News. (Field Notes rejects any other tag.)
-excerpt: "One or two sentences."    # required. Shown on the index card, in search results and in
-                                    #   link previews. Plain text, no Markdown.
-draft: true                         # optional. true = not published. Remove it to publish.
-hero: hero.png                      # optional. An image beside the page used as the card picture.
-                                    #   The current guides don't use one.
-slug: some-other-slug               # optional. Overrides the folder name as the address. Avoid.
+### Perch
 
-# Fields used only by this repo (the Field Notes build ignores them):
-topic: species-and-regions          # which group the page belongs to in CONTENTS.md
-order: 40                           # sort order within the whole guide, lowest first
----
-```
+- [Share an Outing with Perch](guides/perch-introduction/index.md): turn an analyzed folder into a
+  timeline you can share with a link.
 
-`topic` is one of: `getting-started`, `analyzing`, `reviewing-and-culling`, `species-and-regions`,
-`perch`, `cloud-compute`, `account`, `troubleshooting`, `faq`.
+### Troubleshooting
 
-Field Notes also supports `banner:` (an orange notice at the top of a post) and `comments:`. Guides
-don't normally need either.
+- [Send Feedback, a Bug Report or Your Logs](guides/send-feedback/index.md): the quickest way to
+  get help, report a problem or suggest an idea, and what gets sent.
+- ↗ [Data & Storage](https://projectkestrel.org/notes/data-and-storage/)
+- ↗ [Troubleshooting](https://projectkestrel.org/notes/troubleshooting/)
+- ↗ [Settings](https://projectkestrel.org/notes/settings/)
 
-### Links
+### Questions
 
-Link to other pages by their **site address**, not their file path, so links keep working after
-the merge:
+- [Frequently Asked Questions](guides/kestrel-faq/index.md): cost, privacy, cameras, accuracy and
+  how Kestrel fits with your photo editor.
 
-- another guide in this repo or on Field Notes: `[Choose your bird region](/notes/bird-regions/)`
-- other parts of the website: `[Download page](/download)`, `[Perch](/perch)`, `[contact form](/contact)`
+## Contributing
 
-These links don't resolve when you browse this repo on GitHub. That's expected.
+Thank you for helping other birders get more out of Kestrel. Corrections, new pages and rewrites
+are all welcome.
 
-## Screenshots
+### Suggest a fix
 
-- **Rendered, not captured.** The screenshots are made by
-  [`tools/screenshots/render-screenshots.cjs`](tools/screenshots/render-screenshots.cjs). It loads
-  the desktop app's real HTML, CSS and JavaScript in a headless browser and replaces the app's
-  connection to its Python side with invented data. The interface is genuine; the content is not.
-- **Placeholder photos.** The "bird photos" in the screenshots are drawn cartoon birds labelled
-  *placeholder image*. The folder names, file names, times and scores are invented. Species names
-  are ordinary common birds, chosen so the screens read naturally. No real photos, user data or
-  personal paths appear.
-- **File names** are lowercase and hyphenated, and describe the screen: `change-settings-dialog.png`.
-- **Format and size:** PNG, 1440 × 900 window at 1× scale, cropped to the part that matters. Keep each
-  file under 800 KB (the current ones are 35–280 KB).
-- **Alt text** describes what the reader needs to see, not just "screenshot".
+Found a step that doesn't match the app, a broken link or something unclear? Open an issue, or send
+a pull request that edits the page. Say which version of Kestrel you're using (shown at the bottom
+right of the main window) and, for a mismatch, what the app actually shows.
 
-To regenerate after the app changes:
+### Write or rewrite a page
 
-```bash
-# needs Node 18+ and Playwright with a Chromium build available
-node tools/screenshots/render-screenshots.cjs --app /path/to/ProjectKestrel/analyzer
-node tools/screenshots/render-screenshots.cjs --app /path/to/ProjectKestrel/analyzer --only culling-assistant
-```
+1. Check the contents above and the list below so work isn't duplicated.
+2. Copy [`templates/guide.md`](templates/guide.md) to `guides/<slug>/index.md`. The folder name
+   becomes the page's address on the website: `guides/bird-regions/` becomes
+   `projectkestrel.org/notes/bird-regions/`.
+3. Follow [WRITING.md](WRITING.md) for the frontmatter, links and screenshots, and the
+   [style guide](STYLE_GUIDE.md) for wording.
+4. Check every step against the current app, then add the page to the contents above.
+5. For screenshots, add an entry to `tools/screenshots/shots.cjs` and render it with the script
+   instead of capturing your own screen. That keeps personal data out of a public repository.
 
-The script copies the app's front end into a temporary folder (it never changes the app checkout),
-serves it on `127.0.0.1`, and writes PNGs into `guides/<slug>/`. Each screenshot is a short entry in
-[`tools/screenshots/shots.cjs`](tools/screenshots/shots.cjs); if a button moves or is renamed in
-the app, update the selector there. After regenerating, look at every image before committing.
+Pages that would help next:
 
-## How this merges into Field Notes
+- A tour of the main window and the timeline
+- Faster analysis: GPU options and Enhanced GPU performance
+- Finding other wildlife, not just birds
+- Upgrading older folders to analysis version 3.0
+- Smart search: find photos by species or by describing them
+- Merging, splitting and regrouping scenes
+- Fixing a wrong camera clock (Adjust Capture Time)
+- Correcting species tags and marking scenes as reviewed
+- Perch Groups, and who can see a perch
+- Analyzing in the cloud with Cloud Compute
+- Signing in, managing and deleting your account
+- "Repair Kestrel Data": when photos and analysis no longer match
 
-The website's Field Notes build compiles Markdown files under `content/notes/<section>/` into
-`/notes/<slug>/`. This repo mirrors that layout for the `guides` section:
+### Before you open a pull request
 
-| This repo | Website |
-|---|---|
-| `guides/<slug>/index.md` | `content/notes/guides/<slug>/index.md` |
-| `guides/<slug>/*.png` | copied by the build to `/notes/<slug>/*.png` |
-| frontmatter `title`, `date`, `section`, `tags`, `excerpt`, `draft`, `hero` | used as-is |
-| frontmatter `topic`, `order` | ignored by the build today |
+- Read your page through once as if you'd never used Kestrel.
+- Look at every screenshot you add or change.
+- Make sure nothing personal is in the text or images: names, email addresses, user names, real
+  folder paths or precise locations.
 
-So merging a finished page is a copy: move its folder into `content/notes/guides/`, remove
-`draft: true`, run the site's `npm run build:notes:check`, then `npm run build:notes`.
+### License
 
-Things to know about that pipeline:
-
-- **One flat list.** Field Notes has no sub-sections inside Guides: every guide becomes
-  `/notes/<slug>/`, and slugs must be unique across *all* Field Notes posts (changelogs and essays
-  included). The topic grouping in this repo lives in the `topic`/`order` fields and in
-  CONTENTS.md. A future change to the site could use those fields to group the Guides tab.
-- **Drafts are skipped.** `draft: true` pages produce no HTML and don't appear in the index.
-- **Plain Markdown works best.** Raw HTML passes through, but avoid it. No Obsidian syntax:
-  no `[[wikilinks]]`, `![[embeds]]` or `> [!callout]` blocks.
-- **Headings have no anchors** in the current build, so don't link to `#a-heading`.
-- The first paragraph of each page is shown larger, as a lead. Make it count.
-
-### Existing Field Notes guides
-
-The site already has eight guides. This repo does not copy them. The plan for each:
-
-| Existing guide | Plan |
-|---|---|
-| `getting-started` | **Replace** with `install-and-first-run` (here). Then redirect the old address. |
-| `troubleshooting` | **Migrate and rewrite.** Parts are out of date (it says there's no GPU support). New troubleshooting pages will live here, starting with `send-feedback`. |
-| `settings` | **Migrate and rewrite.** Out of date: analysis options such as wildlife detection and detection confidence moved from Settings to the Analyze Folders window. |
-| `data-and-storage` | **Migrate with small fixes.** "Clear Kestrel Data" is now **Folder Actions → Clear Kestrel Analysis Data**. Linked from the new pages meanwhile. |
-| `metadata-help` | **Link, keep the address.** Shipped versions of the app link to `/help/metadata-help`, which redirects to it. If it moves here, keep the slug `metadata-help`. |
-| `nikon-unsupported-raws` | **Link, keep the address.** The app links straight to `/notes/nikon-unsupported-raws`. |
-| `app-store-release`, `windows-installer-retirement` | **Leave on Field Notes.** They're announcements more than guides. Linked from here. |
-
-## License (proposed)
-
-**Proposed, owner to confirm:** the text of these guides under
-[Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/),
-and the screenshot script under the same license as the app (AGPLv3). The screenshots show the
-app's interface, which is AGPLv3. No `LICENSE` file has been added yet; one will be once this is
-decided.
+The proposed license for the text is CC BY 4.0, and for the screenshot script the same license as
+the app (AGPLv3). This is not final yet. By contributing, you agree your contribution can be
+published under whichever license the maintainer confirms.
 
 ## Related
 

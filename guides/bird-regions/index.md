@@ -4,7 +4,6 @@ date: 2026-11-26
 section: guides
 tags: [Desktop]
 excerpt: "Tell Kestrel where you go birding so it picks species from the right part of the world, and re-score a folder if you shot it somewhere else."
-draft: true
 topic: species-and-regions
 order: 40
 ---

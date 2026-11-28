@@ -4,7 +4,6 @@ date: 2026-11-26
 section: guides
 tags: [Desktop]
 excerpt: "Sort a whole outing into keepers and rejects with a few simple rules, adjust by hand, then hand the result to your photo editor."
-draft: true
 topic: reviewing-and-culling
 order: 35
 ---
