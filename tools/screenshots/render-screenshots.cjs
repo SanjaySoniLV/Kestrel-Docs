@@ -25,6 +25,7 @@ const { chromium } = require('playwright');
 const { buildFixtures } = require('./fixtures.cjs');
 const { drawAllInPage } = require('./placeholder-images.cjs');
 const { installBridgeStub } = require('./bridge-stub.cjs');
+const { loadSamples } = require('./samples.cjs');
 
 const REPO = path.resolve(__dirname, '..', '..');
 const GUIDES = path.join(REPO, 'guides');
@@ -35,6 +36,7 @@ function arg(name, def) {
 }
 
 const APP = arg('--app', process.env.KESTREL_APP_DIR || '');
+const SAMPLES = arg('--samples', '');
 const ONLY = (arg('--only', '') || '').split(',').filter(Boolean);
 if (!APP || !fs.existsSync(path.join(APP, 'visualizer.html'))) {
   console.error('Pass --app <path to ProjectKestrel/analyzer> (the folder that holds visualizer.html).');
@@ -62,8 +64,18 @@ copyDir(path.join(APP, 'css'), path.join(WORK, 'css'), (n) => /\.(css|png|svg|wo
 
 // ── 2. Serve it ────────────────────────────────────────────────────────────
 const MIME = { '.txt': 'text/plain', '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.png': 'image/png', '.svg': 'image/svg+xml' };
+let sampleFiles = {};
 const server = http.createServer((req, res) => {
   const url = decodeURIComponent((req.url || '/').split('?')[0]);
+  const m = url.match(/^\/__samples\/([^/]+)\/(.+)$/);
+  if (m && sampleFiles[m[1]]) {
+    const base = sampleFiles[m[1]];
+    const f = path.join(base, path.normalize(m[2]).replace(/^([/\\])+/, ''));
+    if (!f.startsWith(base) || !fs.existsSync(f)) { res.writeHead(404); res.end(); return; }
+    res.writeHead(200, { 'Content-Type': 'image/jpeg' });
+    fs.createReadStream(f).pipe(res);
+    return;
+  }
   const file = path.join(WORK, path.normalize(url).replace(/^([/\\])+/, ''));
   if (!file.startsWith(WORK) || !fs.existsSync(file) || fs.statSync(file).isDirectory()) {
     res.writeHead(404); res.end(); return;
@@ -81,16 +93,25 @@ async function main() {
   const context = await browser.newContext({ viewport: { width: 1440, height: 900 }, deviceScaleFactor: 1, colorScheme: 'dark' });
 
   // Draw the placeholder photos once.
-  const fx = buildFixtures();
-  const specs = {};
-  for (const f of Object.values(fx.folders)) Object.assign(specs, f.images);
-  const drawPage = await context.newPage();
-  await drawPage.goto(`${base}/logo.png`);
-  const images = await drawPage.evaluate(drawAllInPage, specs);
-  await drawPage.close();
+  let fx;
+  let images = {};
   const folders = {};
-  for (const [root, f] of Object.entries(fx.folders)) {
-    folders[root] = { name: f.name, csv: f.csv, scenedata: f.scenedata, ratings: f.ratings, imageCount: f.imageCount, sceneCount: f.sceneCount };
+  if (SAMPLES) {
+    // Real demo photos: images are fetched from the server on demand.
+    fx = loadSamples(SAMPLES);
+    sampleFiles = fx.files;
+    Object.assign(folders, fx.folders);
+  } else {
+    fx = buildFixtures();
+    const specs = {};
+    for (const f of Object.values(fx.folders)) Object.assign(specs, f.images);
+    const drawPage = await context.newPage();
+    await drawPage.goto(`${base}/logo.png`);
+    images = await drawPage.evaluate(drawAllInPage, specs);
+    await drawPage.close();
+    for (const [root, f] of Object.entries(fx.folders)) {
+      folders[root] = { name: f.name, csv: f.csv, scenedata: f.scenedata, ratings: f.ratings, imageCount: f.imageCount, sceneCount: f.sceneCount };
+    }
   }
   const roots = Object.keys(folders);
 
@@ -118,7 +139,24 @@ async function main() {
     fs.mkdirSync(dir, { recursive: true });
     const file = path.join(dir, name);
     const target = opts.selector ? page.locator(opts.selector).first() : page;
-    await target.screenshot({ path: file, type: 'png', clip: opts.clip });
+    if (name.endsWith('.webp')) {
+      // Playwright only writes PNG/JPEG; let Chromium's own encoder make the WebP.
+      const png = await target.screenshot({ type: 'png', clip: opts.clip });
+      const enc = await context.newPage();
+      const b64 = await enc.evaluate(async (src) => {
+        const img = new Image();
+        img.src = src;
+        await img.decode();
+        const c = document.createElement('canvas');
+        c.width = img.naturalWidth; c.height = img.naturalHeight;
+        c.getContext('2d').drawImage(img, 0, 0);
+        return c.toDataURL('image/webp', 0.86).split(',')[1];
+      }, `data:image/png;base64,${png.toString('base64')}`);
+      await enc.close();
+      fs.writeFileSync(file, Buffer.from(b64, 'base64'));
+    } else {
+      await target.screenshot({ path: file, type: 'png', clip: opts.clip });
+    }
     const kb = Math.round(fs.statSync(file).size / 1024);
     console.log(`  ✓ ${path.relative(REPO, file)} (${kb} KB)`);
     if (kb > 800) console.warn(`    ! over 800 KB — consider a smaller clip`);

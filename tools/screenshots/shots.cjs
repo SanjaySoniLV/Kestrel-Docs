@@ -1,18 +1,39 @@
 // The list of screenshots. Each entry opens the app (with the stub bridge and
-// invented folders), clicks to the right place and saves one or more PNGs
-// beside a guide page: guides/<slug>/<file>.png.
+// the demo library), clicks to the right place and saves one or more images
+// beside a guide page: guides/<slug>/<file>.
 //
 // Selectors and button ids come from the desktop app's visualizer.html and
-// culling.html. If the app's markup changes, update them here.
+// js/*.js. If the app's markup changes, update them here.
+//
+// Cull mode is not rendered here: it needs more of the app's Python side than
+// the stub provides. Its screenshots are captured from the real app.
 
 'use strict';
 
-/** Click "+ Load Folders…": the stub's folder picker returns the invented library. */
+/** Click "Add folders…": the stub's folder picker returns the demo library. */
 async function loadLibrary(page, sleep) {
   await page.click('#pickFolder');
-  await sleep(2500);
+  await sleep(3500);
   await page.evaluate(() => window.scrollTo(0, 0));
   await sleep(800);
+}
+
+/** Open the Analyze window with the library added and the first folder ticked. */
+async function openAnalyze(page, sleep) {
+  await page.click('#analyzeQueueBtn');
+  await sleep(800);
+  await page.click('#analyzeDlgLoadFolders');
+  await sleep(2500);
+  await page.locator('#analyzeDlgTree input[type=checkbox]').nth(1).check().catch(() => {});
+  await sleep(1200);
+}
+
+/** Open Settings on one section. */
+async function openSettings(page, sleep, section) {
+  await page.click('#openSettings');
+  await sleep(1000);
+  await page.click(`[data-settings-section="${section}"]`);
+  await sleep(600);
 }
 
 module.exports = [
@@ -20,24 +41,9 @@ module.exports = [
     name: 'welcome',
     async run({ openApp, save, sleep }) {
       const page = await openApp();
-      await sleep(500);
-      await save(page, 'install-and-first-run', 'welcome-screen.png');
       await page.evaluate(() => openTutorialChooser());
       await sleep(600);
-      await save(page, 'install-and-first-run', 'tutorial-chooser.png', { selector: '#tutorialChooserDlg' });
-    },
-  },
-  {
-    name: 'analyze-dialog',
-    async run({ openApp, save, sleep }) {
-      const page = await openApp({ analyzed: false });
-      await page.click('#analyzeQueueBtn');
-      await sleep(800);
-      await page.click('#analyzeDlgLoadFolders');
-      await sleep(2500);
-      await page.locator('#analyzeDlgTree input[type=checkbox]').nth(1).check().catch(() => {});
-      await sleep(1500);
-      await save(page, 'analyze-a-folder', 'analyze-folders-dialog.png', { selector: '#analyzeQueueDlg' });
+      await save(page, 'getting-started', 'tutorial-chooser.webp', { selector: '#tutorialChooserDlg' });
     },
   },
   {
@@ -45,7 +51,41 @@ module.exports = [
     async run({ openApp, save, sleep }) {
       const page = await openApp();
       await loadLibrary(page, sleep);
-      await save(page, 'scenes-and-sharpness', 'timeline.png');
+      await save(page, 'main-window', 'main-window.webp');
+      await page.click('#tfbMoreBtn');
+      await sleep(500);
+      const box = await page.locator('#tfbMorePopover').boundingBox();
+      await save(page, 'main-window', 'view-menu.webp', {
+        clip: { x: box.x - 16, y: 0, width: box.width + 32, height: box.y + box.height + 16 },
+      });
+    },
+  },
+  {
+    name: 'analyze-dialog',
+    async run({ openApp, save, sleep }) {
+      const page = await openApp({ analyzed: false });
+      await openAnalyze(page, sleep);
+      await save(page, 'analyze-a-folder', 'step-1-folders.webp', { selector: '#analyzeQueueDlg' });
+      await page.click('#adlgNext');
+      await sleep(800);
+      await save(page, 'analyze-a-folder', 'step-2-settings.webp', { selector: '#analyzeQueueDlg' });
+      await page.click('#adlgNext');
+      await sleep(1200);
+      await save(page, 'analyze-a-folder', 'step-3-run.webp', { selector: '#analyzeQueueDlg' });
+    },
+  },
+  {
+    name: 'analyze-region',
+    async run({ openApp, save, sleep }) {
+      const page = await openApp({ analyzed: false });
+      await openAnalyze(page, sleep);
+      await page.click('#adlgNext');
+      await sleep(800);
+      const sel = await page.locator('#adlgSpeciesRegionMode').boundingBox();
+      const dlg = await page.locator('#analyzeQueueDlg').boundingBox();
+      await save(page, 'bird-regions', 'analyze-where-taken.webp', {
+        clip: { x: dlg.x, y: sel.y - 60, width: dlg.width, height: 130 },
+      });
     },
   },
   {
@@ -53,76 +93,65 @@ module.exports = [
     async run({ openApp, save, sleep }) {
       const page = await openApp();
       await loadLibrary(page, sleep);
-      // Open the first scene card (Great Blue Heron).
       await page.locator('#sceneGrid .scene-card, #sceneGrid [data-scene-id]').first().click();
-      await sleep(2500);
-      await save(page, 'scenes-and-sharpness', 'scene-viewer.png');
+      await sleep(3000);
+      await save(page, 'scene-viewer', 'scene-viewer.webp');
     },
   },
   {
-    name: 'settings-regions',
+    name: 'settings',
     async run({ openApp, save, sleep }) {
       const page = await openApp();
-      await page.click('#openSettings');
-      await sleep(1000);
-      await page.evaluate(() => {
-        const h = [...document.querySelectorAll('#settingsDlg h4')].find(x => /Species/.test(x.textContent));
-        if (h) h.scrollIntoView({ block: 'start' });
-      });
-      await sleep(400);
-      await save(page, 'bird-regions', 'settings-species-and-region.png', { selector: '#settingsDlg' });
+      for (const [section, file, slug] of [
+        ['general', 'settings-general.webp', 'settings'],
+        ['ratings', 'settings-star-ratings.webp', 'settings'],
+        ['performance', 'settings-performance.webp', 'faster-analysis'],
+        ['species', 'settings-species.webp', 'bird-regions'],
+        ['keyboard', 'settings-keyboard.webp', 'keyboard-shortcuts'],
+      ]) {
+        await openSettings(page, sleep, section);
+        await save(page, slug, file, { selector: '#settingsDlg' });
+        await page.click('#settingsCancel');
+        await sleep(400);
+      }
     },
   },
   {
-    name: 'analyze-region',
-    async run({ openApp, save, sleep }) {
-      const page = await openApp({ analyzed: false });
-      await page.click('#analyzeQueueBtn');
-      await sleep(800);
-      await page.click('#analyzeDlgLoadFolders');
-      await sleep(2500);
-      await page.evaluate(() => {
-        const q = document.getElementById('adlgSpeciesRegionBlock');
-        if (q) q.scrollIntoView({ block: 'center' });
-      });
-      await sleep(300);
-      const box = await page.locator('.analyze-dlg-settings-critical').boundingBox();
-      await save(page, 'bird-regions', 'analyze-where-taken.png', {
-        clip: { x: box.x - 8, y: box.y - 40, width: box.width + 16, height: box.height + 52 },
-      });
-    },
-  },
-  {
-    name: 'change-settings',
-    async run({ openApp, save, sleep }) {
+    name: 'folder-settings',
+    async run({ openApp, save, sleep, roots }) {
       const page = await openApp();
       await loadLibrary(page, sleep);
       await page.locator('.folder-group-actions-trigger').first().click();
-      await sleep(800);
-      await save(page, 'bird-regions', 'folder-actions-menu.png', {
-        clip: { x: 800, y: 50, width: 640, height: 260 },
+      await sleep(600);
+      const menu = await page.locator('.folder-group-actions-menu').first().boundingBox();
+      await save(page, 'data-and-storage', 'folder-actions-menu.webp', {
+        clip: { x: menu.x - 220, y: Math.max(0, menu.y - 50), width: menu.width + 240, height: menu.height + 70 },
       });
-      await page.locator('.folder-group-actions-item', { hasText: 'Change Settings' }).first().click();
+      await page.keyboard.press('Escape');
+      await page.evaluate((p) => openFolderSettingsDialog(p), roots[0]);
       await sleep(1500);
-      await save(page, 'bird-regions', 'change-settings-dialog.png', { selector: '#folderSettingsDlg' });
+      await save(page, 'data-and-storage', 'folder-settings.webp', { selector: '#folderSettingsDlg' });
     },
   },
   {
-    name: 'culling-assistant',
+    name: 'fix-scenes',
     async run({ openApp, save, sleep, roots }) {
-      const page = await openApp({ html: 'culling.html', query: `?root=${encodeURIComponent(roots[0])}` });
-      await sleep(2500);
-      await page.click('#autoCatToggle');
-      await sleep(600);
-      await page.locator('.cull-card').first().hover().catch(() => {});
-      await sleep(1200);
-      await save(page, 'culling-assistant', 'culling-assistant.png');
-      await page.click('#autoCatToggle');
-      await sleep(300);
-      await page.evaluate(() => { const b = document.getElementById('doneCullingBtn'); if (b) b.disabled = false; });
-      await page.click('#doneCullingBtn');
-      await sleep(1000);
-      await save(page, 'culling-assistant', 'finish-culling.png', { selector: '#confirmDlg' });
+      const page = await openApp();
+      await loadLibrary(page, sleep);
+      // Regroup scenes is not rendered: its preview needs the app's Python side.
+      await page.evaluate((p) => showAdjustCaptureTimeDialog(p), roots[1]);
+      await sleep(1500);
+      await save(page, 'fix-scenes', 'adjust-capture-time.webp', { selector: 'dialog[open] >> nth=-1' });
+    },
+  },
+  {
+    name: 'write-metadata',
+    async run({ openApp, save, sleep, roots }) {
+      const page = await openApp();
+      await loadLibrary(page, sleep);
+      await page.evaluate((p) => { writeMetadataForFolder(p); }, roots[0]);
+      await sleep(1500);
+      await save(page, 'metadata-help', 'write-photo-metadata.webp', { selector: 'dialog[open]' });
     },
   },
   {
@@ -131,10 +160,10 @@ module.exports = [
       const page = await openApp();
       await page.click('#openFeedback');
       await sleep(600);
-      await page.selectOption('#feedbackType', 'bug');
-      await page.fill('#feedbackDesc', 'Analysis stopped at about 40% on a folder of RAW files. The queue says "Error" and the folder shows as Partial.');
+      await page.click('[data-feedback-type="bug"]');
+      await page.fill('#feedbackDesc', 'Analysis stopped at about 40% on a folder of RAW files. The queue says "Error" and the folder shows as partly analyzed.');
       await sleep(300);
-      await save(page, 'send-feedback', 'feedback-dialog.png', { selector: '#feedbackDlg' });
+      await save(page, 'troubleshooting', 'feedback-dialog.webp', { selector: '#feedbackDlg' });
     },
   },
   {
@@ -154,7 +183,7 @@ module.exports = [
       await sleep(300);
       const dlg = await page.locator('#perchUploadDlg').boundingBox();
       const btn = await page.locator('#perchUploadSignInBtn').boundingBox();
-      await save(page, 'perch-introduction', 'share-with-perch-signed-out.png', {
+      await save(page, 'perch-introduction', 'share-with-perch-signed-out.webp', {
         clip: { x: dlg.x, y: dlg.y, width: dlg.width, height: Math.min(dlg.height, btn.y + btn.height + 20 - dlg.y) },
       });
     },

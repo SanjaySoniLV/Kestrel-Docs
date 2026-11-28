@@ -1,11 +1,9 @@
 ---
-title: "Keyboard shortcuts"
-date: 2026-11-28
-section: guides
-tags: [Desktop]
+title: "Keyboard shortcuts and one-handed culling"
+updated: 2026-11-28
+topic: culling
+order: 3
 excerpt: "Every key in Cull mode and the scene viewer, and how to change them or pick a one-handed layout."
-topic: reviewing-and-culling
-order: 38
 ---
 Cull mode and the scene viewer are built for the keyboard. These are the default keys. You can change any of them in **Settings → Keyboard**.
 
@@ -54,7 +52,10 @@ These work in both Cull mode and the scene viewer.
 
 ## Change a key
 
-Open **Settings → Keyboard**, click a key, and press the new one. Each action can have a second key too, with **Add key**. If the key is already used, Kestrel tells you what uses it and offers to swap the two. A few keys, such as <kbd>Shift</kbd>+<kbd>Tab</kbd> and the <kbd>Ctrl</kbd> shortcuts, always mean the same thing and can't be changed. **Restore defaults** puts everything back.
+Open **Settings → Keyboard**, click a key, and press the new one.
+
+![Settings, Keyboard section: a Layout menu set to Default, then each action with its key and an Extra key button](settings-keyboard.webp)
+ Each action can have a second key too, with **Add key**. If the key is already used, Kestrel tells you what uses it and offers to swap the two. A few keys, such as <kbd>Shift</kbd>+<kbd>Tab</kbd> and the <kbd>Ctrl</kbd> shortcuts, always mean the same thing and can't be changed. **Restore defaults** puts everything back.
 
 ## One-handed layouts
 

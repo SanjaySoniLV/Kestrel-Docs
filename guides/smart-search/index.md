@@ -1,11 +1,9 @@
 ---
 title: "Find photos with smart search"
-date: 2026-11-28
-section: guides
-tags: [Desktop]
+updated: 2026-11-28
+topic: reviewing
+order: 4
 excerpt: "Type a species, a family, or a description such as bird in flight, and Kestrel finds the matching photos across the folders you have open."
-topic: reviewing-and-culling
-order: 37
 ---
 The search box at the top of the library finds photos two ways: by the **species or family** tags, and by **describing the photo**. You can mix them, for example "heron in flight".
 
