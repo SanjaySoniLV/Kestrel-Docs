@@ -24,6 +24,7 @@ guides/
     index.md         one page
     *.webp           its screenshots, beside it
 tools/
+  check-links.mjs    checks links between pages, and that every image is present and used
   screenshots/       the script that renders the screenshots from the app's own HTML
 ```
 
@@ -70,6 +71,13 @@ website:
 
 These links don't resolve when you browse this repo on GitHub. That's expected. Don't link to heading
 anchors; the site doesn't make them.
+
+Check links and images before committing. With `--site`, links to other parts of the website are
+checked against a website checkout too:
+
+```bash
+node tools/check-links.mjs --site /path/to/kestrel-website
+```
 
 ## Screenshots
 
