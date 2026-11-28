@@ -4,7 +4,6 @@ date: 2026-11-26
 section: guides
 tags: [Desktop]
 excerpt: "The quickest way to get help, report a problem or suggest an idea is the Feedback button inside Kestrel. Here's what to include and what gets sent."
-draft: true
 topic: troubleshooting
 order: 80
 ---

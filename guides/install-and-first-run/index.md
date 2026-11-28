@@ -4,7 +4,6 @@ date: 2026-11-26
 section: guides
 tags: [Desktop]
 excerpt: "Get Project Kestrel onto your Windows PC or Mac, open it for the first time, and find your way around the main window."
-draft: true
 topic: getting-started
 order: 10
 ---

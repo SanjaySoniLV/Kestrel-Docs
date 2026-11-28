@@ -4,7 +4,6 @@ date: 2026-11-26
 section: guides
 tags: [Desktop]
 excerpt: "How Kestrel groups your bursts into scenes, how it scores sharpness, and how those scores become star ratings you can adjust."
-draft: true
 topic: reviewing-and-culling
 order: 30
 ---

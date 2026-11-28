@@ -4,7 +4,6 @@ date: 2026-11-26
 section: guides
 tags: [Perch, Desktop]
 excerpt: "Perch turns an analyzed folder into a timeline you can share with a link: the whole morning, not just one photo. Here's how to publish your first one."
-draft: true
 topic: perch
 order: 50
 ---
