@@ -1,10 +1,10 @@
 ---
 title: "The scene viewer"
+checked: "7.3.0"
 updated: 2026-11-28
 topic: reviewing
 order: 2
 excerpt: "Look closely at one scene: zoom into the RAW, brighten the preview, check for blown highlights, mark favorites, switch between birds and fix the species."
-draft: true
 ---
 The scene viewer is where you look closely at one scene. Click any scene card on the timeline to open it. Press <kbd>Esc</kbd> to close it.
 

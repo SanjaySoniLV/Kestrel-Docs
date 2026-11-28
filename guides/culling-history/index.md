@@ -1,10 +1,10 @@
 ---
 title: "Culling history and undo"
+checked: "7.3.0"
 updated: 2026-11-28
 topic: culling
 order: 2
 excerpt: "Look back at an earlier pass, put moved rejects back, return to the end of any pass, or start a folder's culling again. Nothing is ever deleted."
-draft: true
 ---
 You can cull a folder as many times as you like, and change your mind about any of it. Kestrel keeps a record of every pass, and nothing it does to your photos is permanent: the most it does is move rejects into a `_KESTREL_Rejects` folder, and it can move them back.
 

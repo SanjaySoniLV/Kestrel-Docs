@@ -1,10 +1,10 @@
 ---
 title: "Choose your bird region"
+checked: "7.3.0"
 updated: 2026-11-28
 topic: analyzing
 order: 2
 excerpt: "Tell Kestrel where you photograph birds, so its species suggestions come from the right part of the world, and fix a folder analyzed with the wrong region."
-draft: true
 ---
 Kestrel can name birds from the world's roughly 11,000 species. That's a lot of look-alikes. If you photographed a gull in Ohio, you don't want Kestrel weighing up gulls that only live in Japan. Telling Kestrel **where you were** narrows the list, and that makes its suggestions noticeably more accurate.
 

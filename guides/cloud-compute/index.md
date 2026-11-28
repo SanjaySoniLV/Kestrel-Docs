@@ -1,10 +1,10 @@
 ---
 title: "Analyze in the cloud with Cloud Compute"
+checked: "7.3.0"
 updated: 2026-11-28
 topic: add-ons
 order: 1
 excerpt: "Send a big folder to fast cloud GPUs instead of tying up your computer for hours: when it helps, how to start a job, and how the results come back."
-draft: true
 ---
 Cloud Compute is an optional, paid add-on. It runs the same analysis Kestrel runs on your computer, on fast cloud graphics cards, several at once. You get the same results, usually much sooner, and your computer is free while it works.
 

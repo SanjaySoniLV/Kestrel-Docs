@@ -1,5 +1,6 @@
 ---
 title: "Cull a folder with Cull mode"
+checked: "7.3.0"
 updated: 2026-11-28
 topic: culling
 order: 1

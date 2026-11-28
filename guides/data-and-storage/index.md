@@ -1,10 +1,10 @@
 ---
 title: "Where Kestrel keeps your data"
+checked: "7.3.0"
 updated: 2026-11-28
 topic: settings-and-data
 order: 2
 excerpt: "The hidden .kestrel folder beside your photos, per-folder settings, repairing a folder after you move or rename photos, upgrading older folders, and removing Kestrel's data."
-draft: true
 ---
 Kestrel keeps everything it learns about a folder in a hidden `.kestrel` folder inside that folder. Your photos stay where they are, unchanged. Because the analysis travels with the photos, you can move a whole outing folder to another drive or computer and open it there.
 

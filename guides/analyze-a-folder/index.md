@@ -1,10 +1,10 @@
 ---
 title: "Analyze a folder"
+checked: "7.3.0"
 updated: 2026-11-28
 topic: analyzing
 order: 1
 excerpt: "Pick the folders from your outing, answer three questions about the shoot, and choose where it runs. Kestrel finds the birds, scores them, suggests species and groups bursts into scenes."
-draft: true
 ---
 Analysis is where Kestrel does its work. For every photo it finds each bird, scores how sharp it is, suggests a species, and groups your bursts into scenes. You do this once per folder. After that, the folder opens in seconds.
 

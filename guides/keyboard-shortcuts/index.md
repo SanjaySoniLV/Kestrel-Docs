@@ -1,5 +1,6 @@
 ---
 title: "Keyboard shortcuts and one-handed culling"
+checked: "7.3.0"
 updated: 2026-11-28
 topic: culling
 order: 3

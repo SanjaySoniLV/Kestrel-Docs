@@ -1,10 +1,10 @@
 ---
 title: "How Kestrel fits into my workflow"
+checked: "7.3.0"
 updated: 2026-11-28
 topic: getting-started
 order: 2
 excerpt: "Where Kestrel sits between your memory card and your photo editor: copy, analyze, cull, then edit only the keepers."
-draft: true
 ---
 Kestrel sits between your memory card and your photo editor. It does the slow part of a birding day's photos, finding the sharp frames in a few thousand near-identical ones, so that your editor only ever sees the keepers.
 

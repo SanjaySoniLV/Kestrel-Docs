@@ -1,10 +1,10 @@
 ---
 title: "Settings, section by section"
+checked: "7.3.0"
 updated: 2026-11-28
 topic: settings-and-data
 order: 1
 excerpt: "Every option in Kestrel's Settings window, what it does, and when you might change it."
-draft: true
 ---
 Click **Settings** at the bottom left. The sections are listed down the left side. Most changes apply when you click **Save**.
 
@@ -32,6 +32,8 @@ Change any key in Cull mode and the scene viewer, or start from a one-handed lay
 
 - **Rating style**: how strict Kestrel is when it turns Quality scores into stars, from **Very strict** to **Very lenient**. **Balanced** suits most photographers. **Custom** lets you drag each star to the Quality it needs. Stars you set yourself never change.
 - **Quality scorer**: the **Original model** or the **Newer model** added in Arctic Tern. Both judge focus and sharpness only, and both scores are saved during analysis, so switching is instant.
+
+![Settings, Star ratings section: Rating style with its star bands shown as a strip, and the Quality scorer](settings-star-ratings.webp)
 
 See [Scenes, Quality and star ratings](/docs/scenes-and-sharpness/).
 

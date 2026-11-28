@@ -1,10 +1,10 @@
 ---
 title: "Cloud Compute plans and your photos"
+checked: "7.3.0"
 updated: 2026-11-28
 topic: add-ons
 order: 2
 excerpt: "The free allowance, monthly plans and one-time backlog packs, how usage is counted, and what happens to your photos in the cloud."
-draft: true
 ---
 Every new Project Kestrel account gets **2,500 photos of Cloud Compute free**, with no card needed. After that, you can subscribe for regular use or buy a one-time pack for a backlog. The current plans and prices are on the [Cloud Compute page](/cloud).
 

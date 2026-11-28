@@ -1,10 +1,10 @@
 ---
 title: "A tour of the main window"
+checked: "7.3.0"
 updated: 2026-11-28
 topic: getting-started
 order: 3
 excerpt: "The library on the left, the timeline of scenes on the right, and the filter bar, View menu and folder actions that sit between them."
-draft: true
 ---
 The main window is where you browse what Kestrel found. Your folders are on the left. On the right, each folder's photos are laid out as a timeline of scenes.
 
@@ -26,6 +26,9 @@ The main window is where you browse what Kestrel found. Your folders are on the 
 - **The search box** finds photos by species or family ("heron"), or by describing them ("bird in flight"). See [Smart search](/docs/smart-search/).
 - **All / To review / Reviewed** shows every scene, only those you haven't worked on yet, or only those you have. A scene counts as reviewed once you accept or reject a photo in it, or set a star rating yourself.
 - **View** holds everything else:
+
+  ![The View menu: Only scenes with favorites, Sort by, Group by folder or by capture time, Show bird thumbnails, Multi-subject mode and Species match threshold](view-menu.webp)
+
   - **Only scenes with favorites**. A heart on the View button tells you this filter is on.
   - **Sort by** capture time, best quality, number of photos or scene number.
   - **Group** by folder or by capture time.

@@ -1,10 +1,10 @@
 ---
 title: "Install Kestrel and take a first look"
+checked: "7.3.0"
 updated: 2026-11-28
 topic: getting-started
 order: 1
 excerpt: "Get Project Kestrel onto your Mac or Windows PC, open it for the first time, and analyze your first folder of bird photos."
-draft: true
 ---
 Project Kestrel is a free, open-source app that sorts through your bird photos on your own computer. It finds the birds, groups each burst into a scene, scores how sharp each bird is and suggests a species. This page gets you from download to your first analyzed folder.
 

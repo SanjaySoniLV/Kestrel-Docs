@@ -1,5 +1,6 @@
 ---
 title: "Find photos with smart search"
+checked: "7.3.0"
 updated: 2026-11-28
 topic: reviewing
 order: 4

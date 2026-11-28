@@ -1,10 +1,10 @@
 ---
 title: "Troubleshooting and feedback"
+checked: "7.3.0"
 updated: 2026-11-28
 topic: troubleshooting
 order: 1
 excerpt: "Quick fixes for common problems, and how to send feedback, a bug report or your logs from inside the app."
-draft: true
 ---
 Most problems have a quick fix. If yours isn't here, send feedback from the app: it's read by the person who makes Kestrel.
 

@@ -1,10 +1,10 @@
 ---
 title: "Cameras and RAW files"
+checked: "7.3.0"
 updated: 2026-11-28
 topic: analyzing
 order: 4
 excerpt: "Which cameras and file types Kestrel reads, RAW and JPEG pairs, Apple Photos and iCloud, and what to do when a photo won't analyze."
-draft: true
 ---
 Kestrel reads RAW files from almost every camera maker, plus JPEG, PNG and TIFF. It looks at folders of files on your computer or an external drive, the same files your editor imports.
 

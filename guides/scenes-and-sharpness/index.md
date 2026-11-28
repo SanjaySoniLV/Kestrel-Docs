@@ -1,10 +1,10 @@
 ---
 title: "Scenes, Quality and star ratings"
+checked: "7.3.0"
 updated: 2026-11-28
 topic: reviewing
 order: 1
 excerpt: "What a scene is, what Kestrel's Quality score measures and what it doesn't, how scores become star ratings, and what counts as reviewed."
-draft: true
 ---
 After analysis, Kestrel shows each outing as a timeline of scenes, with the sharpest photo of each scene up front. This page explains the three ideas behind that view: scenes, the Quality score, and star ratings.
 

@@ -1,12 +1,10 @@
 ---
-title: "Share an Outing with Perch"
-date: 2026-11-26
-section: guides
-tags: [Perch, Desktop]
-excerpt: "Perch turns an analyzed folder into a timeline you can share with a link: the whole morning, not just one photo. Here's how to publish your first one."
-draft: true
-topic: perch
-order: 50
+title: "Share an outing with Perch"
+checked: "7.3.0"
+updated: 2026-11-28
+topic: add-ons
+order: 3
+excerpt: "Publish a whole outing from Kestrel as a web page friends can open in any browser: what's uploaded, how to publish, and keeping it in step with your folder."
 ---
 One photo never tells the whole story of a morning out. **Perch** lets you share the whole outing: every scene, in the order it happened, with the sharpest photo of each scene up front. Friends and family open it in a web browser; they don't need Kestrel.
 
@@ -21,37 +19,32 @@ You choose which scenes go up, and rejected photos are left out unless you say o
 
 ## Signing in
 
-Perch needs a free Project Kestrel account. Click **Sign In** at the top right of Kestrel's main window. Kestrel opens a sign-in page where you can continue with Google or with an email address. On the Mac App Store version you can also use **Sign in with Apple**.
-
-The same account works for Perch, Cloud Compute and sending feedback from your account. You can manage it any time at [myaccount.projectkestrel.org](https://myaccount.projectkestrel.org), or from **Manage my account ↗** in the account panel inside Kestrel.
+Perch needs a free Project Kestrel account. Click **Sign in** at the top of the library. See [Your account](/docs/your-account/).
 
 ## Publish a folder
 
-1. Load the folder in Kestrel, then click **🪶 Share with Perch** in the folder's header. (The button is unavailable while the folder is still being analyzed.)
+1. Load the folder in Kestrel, then click **Share with Perch** in the folder's header. (The button is unavailable while the folder is still being analyzed.)
 2. If you're not signed in yet, you'll see a short explainer and a **Sign in to Perch** button.
 
-   ![The Share with Perch window before signing in, with a short description of Perch and a Sign in to Perch button](share-with-perch-signed-out.png)
+   ![The Share with Perch window before signing in, with a short description of Perch and a Sign in to Perch button](share-with-perch-signed-out.webp)
 
 3. Once you're signed in, the window shows the scenes that will be uploaded. Use **Include all** and **Exclude all**, or click individual scenes, to choose what goes up.
 4. Work through **Before you upload**:
    - **Check the capture time** of the first photo. If your camera clock was wrong, click **Adjust Capture Time** so the timeline shows the right times of day.
-   - **Review your culling.** **Don't upload rejected images** is ticked to start with. If you haven't culled yet, **Enter Cull mode** is right there.
+   - **Confirm species tags**, so viewers can search your perch by what you saw.
+   - **Review your culling.** **Don't upload rejected images** is ticked to start with. If you haven't culled yet, [Cull mode](/docs/cull-mode/) is the quickest way.
    - Check the totals: scenes, images and size. **Perch Usage** shows how much of your storage this will use.
-5. Click **📤 Upload**.
+5. Click **Upload**.
 
-A **🪶 Perch Uploads** panel shows progress. You can keep working while it runs. When it's done, it says **Your perch is ready**; click **Open in browser →** to see it.
+A **Perch Uploads** panel shows progress. You can keep working while it runs. When it's done, it says **Your perch is ready**; click **Open in browser →** to see it.
 
 If an upload is interrupted, for example because your computer went to sleep, the next time you click **Share with Perch** Kestrel offers to **Resume upload** or **Start over**.
 
 ## Choose who can see it
 
-Until you share it, only you can see your new perch. On the perch's page in your browser, click **Share** to choose:
+Until you share it, only you can see your new perch. On its page in your browser, choose **Private**, **Unlisted** or **Public**, and invite people by their Perch username. See [Who can see your perch](/docs/perch-sharing/).
 
-- **Private**: only you, plus anyone you invite by their Perch username.
-- **Unlisted**: anyone with the link can view it, but it isn't listed on your profile.
-- **Public**: listed on your profile and open to everyone.
-
-You can change this whenever you like, and take access away again. On the same page you can give the perch a title, write notes, and mark your favorite photos.
+Then give it a title and a description, hide scenes you'd rather not show, and add notes to the timeline. See [Customize your perch](/docs/perch-customize/).
 
 ## After publishing
 
@@ -59,10 +52,6 @@ Back in Kestrel, the folder's button now reads **On Perch**. Click it to see the
 
 - **Fixed a species tag after publishing?** Kestrel notices, and shows **Tag changes since you published** with a **Sync to Perch** button.
 - **Unlink** disconnects the folder from the perch in Kestrel. It doesn't delete the perch.
-
-## Birded with friends?
-
-If several of you photographed the same outing, **Perch Groups** merge everyone's perches into one shared timeline, so you can see the same heron from three different angles. Groups are set up on the Perch website.
 
 ## Storage
 

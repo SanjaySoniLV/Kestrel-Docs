@@ -1,10 +1,10 @@
 ---
 title: "Fix scenes and capture times"
+checked: "7.3.0"
 updated: 2026-11-28
 topic: reviewing
 order: 3
 excerpt: "Merge two scenes that belong together, split one that doesn't, regroup a whole folder, and shift every photo's time when your camera clock was wrong."
-draft: true
 ---
 Kestrel groups photos into scenes by when they were taken and how alike they look. Most of the time it gets this right. When it doesn't, you can fix one scene by hand or regroup the whole folder, and nothing is analyzed again.
 

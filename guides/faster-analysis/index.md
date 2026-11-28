@@ -1,10 +1,10 @@
 ---
 title: "Make analysis faster"
+checked: "7.3.0"
 updated: 2026-11-28
 topic: analyzing
 order: 3
 excerpt: "What decides how long analysis takes, and the settings that speed it up: the GPU, Fast RAW analysis, Enhanced GPU performance on Windows, and Cloud Compute."
-draft: true
 ---
 Kestrel looks hard at every photo: it finds each bird, outlines it, scores it and names it. On a typical laptop that takes about five seconds a photo, so 1,500 photos is roughly two hours. Here is what makes it faster or slower, and what you can change.
 

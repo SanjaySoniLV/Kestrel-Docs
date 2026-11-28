@@ -1,10 +1,10 @@
 ---
 title: "Your account"
+checked: "7.3.0"
 updated: 2026-11-28
 topic: settings-and-data
 order: 3
 excerpt: "When you need a Project Kestrel account, how to sign in, what the Account window shows, how support conversations work, and how to delete your account."
-draft: true
 ---
 You don't need an account to use Kestrel. Analyzing, browsing, culling and writing metadata all work without one, and offline. An account is only for the two optional online add-ons, [Cloud Compute](/docs/cloud-compute/) and [Perch](/docs/perch-introduction/), and for getting replies to your feedback in one place.
 

@@ -1,10 +1,10 @@
 ---
 title: "Send your picks to Lightroom or another editor"
+checked: "7.3.0"
 updated: 2026-11-28
 topic: culling
 order: 4
 excerpt: "Write your accept and reject decisions, star ratings and species into XMP files that Lightroom, darktable, Capture One and other editors read, and open photos in your editor straight from Kestrel."
-draft: true
 ---
 Kestrel doesn't edit photos. When you have picked your keepers, you take them to your photo editor. Kestrel hands over its work in **XMP files**: small `.xmp` files next to each photo that hold its star rating, its accept or reject label and its species. Almost every photo editor reads them.
 
