@@ -1,7 +1,7 @@
 ---
 title: "Choose your bird region"
 checked: "7.3.0"
-updated: 2026-11-28
+updated: 2026-12-07
 topic: analyzing
 order: 2
 excerpt: "Tell Kestrel where you photograph birds, so its species suggestions come from the right part of the world, and fix a folder analyzed with the wrong region."
@@ -73,7 +73,7 @@ Some things are left alone on purpose:
 - **Species you corrected by hand, and scenes where you clicked Confirm species**, are kept.
 - **Non-bird wildlife** isn't changed.
 
-If the button is greyed out, the note under it says why. The usual reasons are that species identification was turned off when the folder was analyzed, or that the folder was analyzed with an older version of Kestrel. In that case, choose **Folder Actions → Upgrade to Analysis Version 3.0…** first, then re-score.
+If the button is greyed out, the note under it says why. The usual reasons are that species identification was turned off when the folder was analyzed, or that the folder was analyzed with an older version of Kestrel. In that case, choose **Folder Actions → Upgrade to analysis version 4.0** first, then re-score.
 
 ## Tips
 

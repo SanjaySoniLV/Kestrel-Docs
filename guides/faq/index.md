@@ -1,7 +1,7 @@
 ---
 title: "Frequently asked questions"
-checked: "7.3.0"
-updated: 2026-11-28
+checked: "7.4.0"
+updated: 2026-12-07
 topic: faq
 order: 1
 excerpt: "Short answers about cost, privacy, cameras, RAW and JPEG pairs, Apple Photos, how long analysis takes, and how Kestrel fits with your photo editor."
@@ -64,6 +64,14 @@ Good, but not perfect. Kestrel suggests a species for each bird, and it does bes
 ## Does it judge whether my photo is good?
 
 It measures how sharp and in focus the bird is. It doesn't judge composition, light or behavior. Those are up to you.
+
+## Does Kestrel come in my language?
+
+Kestrel's menus and messages come in 15 languages besides English, and bird names in 27. Change them in **Settings → General**. The translations are machine-made, so some wording may be off. See [Use Kestrel in your language](/docs/languages/).
+
+## Do my stats leave my computer?
+
+Not unless you turn on **Sync my stats to my account**. Even then, only counts, capture dates and species names are sent. Bird thumbnails, file names and folder locations stay on your computer. See [Your stats and Kestrel Rewind](/docs/stats-and-rewind/).
 
 ## Something isn't working. Who do I tell?
 

@@ -1,7 +1,7 @@
 ---
 title: "Analyze a folder"
-checked: "7.3.0"
-updated: 2026-11-28
+checked: "7.4.0"
+updated: 2026-12-07
 topic: analyzing
 order: 1
 excerpt: "Pick the folders from your outing, answer three questions about the shoot, and choose where it runs. Kestrel finds the birds, scores them, suggests species and groups bursts into scenes."
@@ -74,7 +74,7 @@ You usually don't need to. Without analyzing again you can:
 - regroup scenes or fix a wrong camera clock: see [Fix scenes and capture times](/docs/fix-scenes/),
 - make the star ratings stricter or more generous: see [Scenes, Quality and star ratings](/docs/scenes-and-sharpness/).
 
-Folders analyzed with an older version of Kestrel can be upgraded instead, from **Folder Actions → Upgrade to Analysis Version 3.0…**. Upgrading reuses the crops Kestrel already saved, so it's much quicker, and it keeps your ratings, decisions and tags.
+Folders analyzed with an older version of Kestrel can be upgraded instead, from **Folder Actions → Upgrade to analysis version 4.0**, or in step 1, where an older folder offers **Upgrade to analysis version 4.0 (fast, keeps your culls)**. Upgrading reads the crops Kestrel already saved, scores their sharpness with the new quality model, and updates species and smart search. It's much quicker than a full analysis, and it keeps your ratings, decisions and edited tags. Sharpness scored from saved crops can differ a little from a full analysis. Upgrades run on your computer, never on Cloud Compute.
 
 ## Which photos can Kestrel read?
 

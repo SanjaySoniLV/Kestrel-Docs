@@ -1,7 +1,7 @@
 ---
 title: "Cull a folder with Cull mode"
-checked: "7.3.0"
-updated: 2026-11-28
+checked: "7.4.0"
+updated: 2026-12-07
 topic: culling
 order: 1
 excerpt: "Go through an outing one scene at a time, accept or reject each photo starting from Kestrel's picks, then move the rejects aside and write your decisions for your photo editor."
@@ -27,6 +27,8 @@ You can also set:
 - **Accept at least**: keep at least this many photos from every scene, sharpest first, even if none clear the bar.
 - **Keep at most**: keep at most this many from each scene. Favorites are always kept.
 - **Photos with no bird found**: these have no quality score, so Kestrel can't pick for them. They stay marked so you can check them yourself.
+
+Above the histogram, **What counts besides sharpness** has two sliders, **Visible head and face** and **Leaves or branches in front**, from **None** to **Strong**. They start from your settings in **Settings → Star ratings**. Drag one and watch the histogram and the count change as photos move above or below the bar. They apply to this pass only and carry over into the next pass. They never change your settings or your star ratings. See [Head visibility and leaves in front](/docs/scenes-and-sharpness/).
 
 ![Start pass 1: a histogram of Quality scores with the bar at 0.40, 54 of 73 photos accepted, Accept at least 1 per scene, and the choice for photos with no bird found](starting-picks.webp)
 

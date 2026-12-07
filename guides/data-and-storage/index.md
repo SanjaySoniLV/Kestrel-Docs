@@ -1,9 +1,9 @@
 ---
 title: "Where Kestrel keeps your data"
 checked: "7.3.0"
-updated: 2026-11-28
+updated: 2026-12-07
 topic: settings-and-data
-order: 2
+order: 3
 excerpt: "The hidden .kestrel folder beside your photos, per-folder settings, repairing a folder after you move or rename photos, upgrading older folders, and removing Kestrel's data."
 ---
 Kestrel keeps everything it learns about a folder in a hidden `.kestrel` folder inside that folder. Your photos stay where they are, unchanged. Because the analysis travels with the photos, you can move a whole outing folder to another drive or computer and open it there.
@@ -56,7 +56,7 @@ Nothing is changed until you confirm. If Kestrel can't read the folder at all, f
 
 ## Folders from older versions
 
-Folders analyzed before analysis version 3.0 show **Upgrade to Analysis Version 3.0…** in their Folder Actions, and **Upgrade All to 3.0…** appears in the library. Upgrading adds newer scores and search to the folder from the crops Kestrel already saved. It's much quicker than analyzing again, and it keeps your ratings, decisions and tags.
+Folders analyzed before analysis version 4.0 show **Upgrade to analysis version 4.0** in their Folder Actions and **Upgrade to 4.0** in their header, and **Upgrade all** appears in the library. Upgrading rescores sharpness with the new quality model and updates species and smart search, from the crops Kestrel already saved. It's much quicker than analyzing again, and it keeps your ratings, decisions and tags.
 
 ## Removing Kestrel's data
 
