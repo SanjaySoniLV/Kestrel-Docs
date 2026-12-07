@@ -8,9 +8,17 @@ excerpt: "Where Kestrel sits between your memory card and your photo editor: cop
 ---
 Kestrel sits between your memory card and your photo editor. It does the slow part of a birding day's photos, finding the sharp frames in a few thousand near-identical ones, so that your editor only ever sees the keepers.
 
-<video controls preload="none" playsinline poster="/assets/app/timeline.webp" style="width:100%;border-radius:10px" aria-label="Project Kestrel in two minutes: analyze a folder, find your best shots, cull a day of photos, and send your decisions to your photo editor"><source src="/assets/video/kestrel-in-two-minutes.mp4" type="video/mp4" /></video>
+<video controls preload="none" playsinline poster="/assets/video/kestrel-in-your-workflow-poster.webp" style="width:100%;border-radius:10px" aria-label="Three ways to use Kestrel: do it all in Kestrel, keep your photo editor, or cull first and import less"><source src="/assets/video/kestrel-in-your-workflow.mp4" type="video/mp4" /></video>
 
-The video shows the whole workflow in two minutes. The steps are written out below.
+## Three ways to use it
+
+Use as much of Kestrel as suits you. The video above shows all three in a minute and a half.
+
+- **Do it all in Kestrel.** Review your photos, mark your favorites, and open just the ones worth editing in your editor, straight from the scene viewer.
+- **Keep your editor.** Rate, accept and reject in Kestrel, then use **Folder Actions → Write Photo Metadata**. Your star ratings and accept or reject decisions arrive in Lightroom, darktable, Capture One or another editor when you import.
+- **Cull first, import less.** Go through the folder in Cull mode, and Kestrel moves the rejects aside so only the keepers reach your editor.
+
+The steps below follow the third way, which most people with a big backlog start with.
 
 ## The short version
 
