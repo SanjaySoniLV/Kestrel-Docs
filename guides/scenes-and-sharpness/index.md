@@ -1,7 +1,7 @@
 ---
 title: "Scenes, Quality and star ratings"
-checked: "7.4.0"
-updated: 2026-12-07
+checked: "7.6.0"
+updated: 2026-12-20
 topic: reviewing
 order: 1
 excerpt: "What a scene is, what Kestrel's Quality score measures, how head visibility and leaves can count, how scores become star ratings, and what counts as reviewed."
@@ -92,7 +92,7 @@ Changing the profile takes effect straight away for every loaded folder. There's
 Two separate things can be "done" about a scene:
 
 - **Reviewed** means you have worked on it: you accepted or rejected a photo in it, or set a star rating yourself. The **All / To review / Reviewed** switch above the timeline filters on this, and reviewed scenes show a check mark.
-- **Confirm species** means you have checked the species and family tags Kestrel shows on the scene. Click **Confirm species** in the scene viewer, or select several scenes and confirm them together. Confirmed tags are kept if you later [re-score species](/docs/bird-regions/).
+- **Confirm species** means you have checked the species Kestrel shows on the scene. Click **Confirm species** in the scene viewer (or press <kbd>R</kbd>), or select several scenes and confirm them together. Confirmed species are kept if you later [re-score species](/docs/bird-regions/).
 
 ## Next steps
 

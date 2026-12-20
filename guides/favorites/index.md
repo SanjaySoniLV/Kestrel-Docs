@@ -1,7 +1,7 @@
 ---
 title: "Keep track of your favorites"
-checked: "7.4.0"
-updated: 2026-12-07
+checked: "7.6.0"
+updated: 2026-12-20
 topic: reviewing
 order: 5
 excerpt: "Mark the photos you love, find them again in the Favorites strip, open them in your editor, and copy or move them to another folder."
@@ -11,13 +11,16 @@ A favorite is a photo you want to come back to: the frame you'll edit first, pri
 ## Mark a favorite
 
 - In the [scene viewer](/docs/scene-viewer/) or [Cull mode](/docs/cull-mode/), press <kbd>F</kbd>, or click the heart on the photo.
-- Click the heart again, or press <kbd>F</kbd> again, to remove it.
+- Click the button again, or press <kbd>F</kbd> again, to step up to **Best**: the heart turns into a gold award ribbon. Once more takes the mark off.
+- <kbd>Shift</kbd>+<kbd>F</kbd>, or <kbd>Shift</kbd>+click on the heart, sets **Best** directly.
+
+**Best** is for your final picks. A Best photo is always a favorite too: removing the favorite also clears Best, and clearing Best keeps the favorite. Videos can't be marked Best, and Best isn't included in photo stats or Perch uploads yet.
 
 Favorites are saved with the folder and kept if you upgrade or analyze it again. In Cull mode, **Keep at most** never drops a favorite.
 
 ## The Favorites strip
 
-Once a folder has favorites, a **Favorites** strip appears above its timeline with a thumbnail of each one. Click the heart beside the **Favorites** label to hide or show it.
+Once a folder has favorites, a **Favorites** strip appears above its timeline with a thumbnail of each one. Best photos come first. Click the heart beside the **Favorites** label to hide or show it.
 
 Click a thumbnail to open all of the folder's favorites together in the scene viewer. Everything works as usual there: accept, reject, stars and hearts are saved to the photo. **View in scene** jumps to the scene the photo came from.
 
@@ -31,7 +34,7 @@ To see only scenes that hold a favorite, use **View → Only scenes with favorit
 
 1. Click **Folder Actions** (the ⋯ menu) on the folder, then **Copy favorites to a folder…**.
 2. Click **Choose folder…** and pick where they should go.
-3. Tick **Move instead of copy** if you want them to leave this folder.
+3. If the folder has Best photos, choose **Best only** to copy just those. Tick **Move instead of copy** if you want them to leave this folder.
 4. Click **Copy** (or **Move**).
 
 Matching RAW, JPEG and `.xmp` files go with each photo. Files already in the destination are never replaced: a photo that's already there is skipped, and a different photo with the same name is saved with `-2` added to its name.

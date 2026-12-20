@@ -1,7 +1,7 @@
 ---
 title: "Send your picks to Lightroom or another editor"
-checked: "7.4.0"
-updated: 2026-12-07
+checked: "7.6.0"
+updated: 2026-12-20
 topic: culling
 order: 4
 excerpt: "Write your accept and reject decisions, star ratings and species into XMP files that Lightroom, darktable, Capture One and other editors read, and open photos in your editor straight from Kestrel."
@@ -28,7 +28,7 @@ The second way lets you choose what to write:
 | **Species Tag** | A keyword with the species, such as "Great Egret" |
 | **Family Tag** | A keyword with the bird family |
 | **Quality Score** | Kestrel's Quality score, in the photo's description |
-| **Favorite** | A `Kestrel|Favorite` keyword on your favorites |
+| **Favorite** | A `Kestrel|Favorite` keyword on your favorites, and `Kestrel|Favorite|Best` on your Best photos |
 
 Which fields start ticked, and how species keywords are laid out, are set in **Settings → Metadata export**. Lightroom Classic users can choose **Grouped by family** there to get one keyword tree with each species under its family.
 

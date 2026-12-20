@@ -1,7 +1,7 @@
 ---
 title: "Keyboard shortcuts and one-handed culling"
-checked: "7.3.0"
-updated: 2026-11-28
+checked: "7.6.0"
+updated: 2026-12-20
 topic: culling
 order: 3
 excerpt: "Every key in Cull mode and the scene viewer, and how to change them or pick a one-handed layout."
@@ -26,7 +26,10 @@ These work in both Cull mode and the scene viewer.
 |---|---|
 | <kbd>Z</kbd> or <kbd>7</kbd> | Accept (with <kbd>Shift</kbd> in Cull mode: the whole scene) |
 | <kbd>C</kbd> or <kbd>9</kbd> | Reject (with <kbd>Shift</kbd> in Cull mode: the whole scene) |
-| <kbd>F</kbd> | Favorite |
+| <kbd>F</kbd> | Favorite, then Best on the next press |
+| <kbd>Shift</kbd>+<kbd>F</kbd> | Best |
+| <kbd>T</kbd> | Change species (opens the species picker) |
+| <kbd>R</kbd> | Confirm species |
 | <kbd>S</kbd> | Focus the scene on this bird |
 
 ## Cull mode only
@@ -36,6 +39,7 @@ These work in both Cull mode and the scene viewer.
 | <kbd>Space</kbd> | Flip between accept and reject |
 | <kbd>Enter</kbd> | Confirm the scene and open the next one |
 | <kbd>Shift</kbd>+<kbd>Enter</kbd> | Make this bird the main bird |
+| <kbd>V</kbd> | Reject undecided: reject every photo in the scene you haven't decided yourself |
 
 ## Scene viewer only
 
@@ -46,10 +50,14 @@ These work in both Cull mode and the scene viewer.
 | <kbd>Space</kbd> | Open the photo in your photo editor |
 | <kbd>Enter</kbd> | Make this bird the main bird |
 | <kbd>B</kbd> | Show or hide the bird numbers |
-| <kbd>Ctrl</kbd>+<kbd>R</kbd> | Confirm the species |
+| <kbd>Ctrl</kbd>+<kbd>R</kbd> | Confirm the species (same as <kbd>R</kbd>) |
 | <kbd>Ctrl</kbd>+<kbd>T</kbd> / <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>T</kbd> | Add a species or family tag |
 | <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>C</kbd> | Clear all tags |
 | <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>R</kbd> | Reset and reassign tags |
+
+In the species picker, press <kbd>1</kbd>–<kbd>9</kbd> to pick a guess, <kbd>Enter</kbd> to pick the highlighted name, and <kbd>Esc</kbd> to close. With the search box empty, <kbd>Delete</kbd> removes the species you are changing, and <kbd>←</kbd> <kbd>→</kbd> switch between species chips.
+
+Tap <kbd>Alt</kbd> in the scene viewer or Cull mode to show each key as a small badge on its control. Tap it again to hide them.
 
 ## Change a key
 

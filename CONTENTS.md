@@ -16,9 +16,9 @@ This file lists what exists. Regenerate the tables when you add, move or rename 
 
 | Page | Slug | Checked |
 |---|---|---|
-| [Analyze a folder](guides/analyze-a-folder/index.md) | `analyze-a-folder` | 7.4.0 |
+| [Analyze a folder](guides/analyze-a-folder/index.md) | `analyze-a-folder` | 7.6.0 |
 | [Choose your bird region](guides/bird-regions/index.md) | `bird-regions` | 7.3.0 |
-| [Make analysis faster](guides/faster-analysis/index.md) | `faster-analysis` | 7.3.0 |
+| [Make analysis faster](guides/faster-analysis/index.md) | `faster-analysis` | 7.6.0 |
 | [Cameras and RAW files](guides/cameras-and-raw/index.md) | `cameras-and-raw` | 7.3.0 |
 | [Nikon High Efficiency RAW files](guides/nikon-unsupported-raws/index.md) | `nikon-unsupported-raws` | – |
 
@@ -26,26 +26,26 @@ This file lists what exists. Regenerate the tables when you add, move or rename 
 
 | Page | Slug | Checked |
 |---|---|---|
-| [Scenes, Quality and star ratings](guides/scenes-and-sharpness/index.md) | `scenes-and-sharpness` | 7.4.0 |
-| [The scene viewer](guides/scene-viewer/index.md) | `scene-viewer` | 7.3.0 |
+| [Scenes, Quality and star ratings](guides/scenes-and-sharpness/index.md) | `scenes-and-sharpness` | 7.6.0 |
+| [The scene viewer](guides/scene-viewer/index.md) | `scene-viewer` | 7.6.0 |
 | [Fix scenes and capture times](guides/fix-scenes/index.md) | `fix-scenes` | 7.3.0 |
 | [Find photos with smart search](guides/smart-search/index.md) | `smart-search` | 7.3.0 |
-| [Keep track of your favorites](guides/favorites/index.md) | `favorites` | 7.4.0 |
+| [Keep track of your favorites](guides/favorites/index.md) | `favorites` | 7.6.0 |
 
 ## Culling
 
 | Page | Slug | Checked |
 |---|---|---|
-| [Cull a folder with Cull mode](guides/cull-mode/index.md) | `cull-mode` | 7.4.0 |
+| [Cull a folder with Cull mode](guides/cull-mode/index.md) | `cull-mode` | 7.6.0 |
 | [Culling history and undo](guides/culling-history/index.md) | `culling-history` | 7.3.0 |
-| [Keyboard shortcuts and one-handed culling](guides/keyboard-shortcuts/index.md) | `keyboard-shortcuts` | 7.3.0 |
-| [Send your picks to Lightroom or another editor](guides/metadata-help/index.md) | `metadata-help` | 7.4.0 |
+| [Keyboard shortcuts and one-handed culling](guides/keyboard-shortcuts/index.md) | `keyboard-shortcuts` | 7.6.0 |
+| [Send your picks to Lightroom or another editor](guides/metadata-help/index.md) | `metadata-help` | 7.6.0 |
 
 ## Settings and data
 
 | Page | Slug | Checked |
 |---|---|---|
-| [Settings, section by section](guides/settings/index.md) | `settings` | 7.4.0 |
+| [Settings, section by section](guides/settings/index.md) | `settings` | 7.6.0 |
 | [Your stats and Kestrel Rewind](guides/stats-and-rewind/index.md) | `stats-and-rewind` | 7.4.0 |
 | [Where Kestrel keeps your data](guides/data-and-storage/index.md) | `data-and-storage` | 7.3.0 |
 | [Your account](guides/your-account/index.md) | `your-account` | 7.3.0 |
@@ -65,7 +65,7 @@ This file lists what exists. Regenerate the tables when you add, move or rename 
 
 | Page | Slug | Checked |
 |---|---|---|
-| [Troubleshooting and feedback](guides/troubleshooting/index.md) | `troubleshooting` | 7.3.0 |
+| [Troubleshooting and feedback](guides/troubleshooting/index.md) | `troubleshooting` | 7.6.0 |
 
 ## Questions
 
