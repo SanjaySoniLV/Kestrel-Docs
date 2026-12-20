@@ -1,7 +1,7 @@
 ---
 title: "Troubleshooting and feedback"
-checked: "7.3.0"
-updated: 2026-11-28
+checked: "7.6.0"
+updated: 2026-12-20
 topic: troubleshooting
 order: 1
 excerpt: "Quick fixes for common problems, and how to send feedback, a bug report or your logs from inside the app."
@@ -68,7 +68,7 @@ If Kestrel crashed the last time you used it, it notices when you open it again 
 
 ## GPU problems during analysis
 
-If analysis has trouble with your graphics card, a strip appears in the **Analysis Queue** panel with a **Report a problem** button. Clicking it opens the feedback form with the right details already filled in.
+If analysis has trouble with your graphics card, a strip appears in the **Analysis Queue** panel with a **Report a problem** button. Clicking it opens the feedback form and adds the GPU details to the log that goes with the report, so the text box starts empty. Add what you saw, or send it as it is.
 
 ## If you can't use the app's Feedback button
 

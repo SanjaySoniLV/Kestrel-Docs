@@ -1,7 +1,7 @@
 ---
 title: "Settings, section by section"
-checked: "7.4.0"
-updated: 2026-12-07
+checked: "7.6.0"
+updated: 2026-12-20
 topic: settings-and-data
 order: 1
 excerpt: "Every option in Kestrel's Settings window, what it does, and when you might change it."
@@ -46,6 +46,7 @@ Defaults for **Write Photo Metadata** and for finishing a Cull mode pass. Nothin
 
 - **Species keyword layout**: **Separate branches (default)** writes `Kestrel|Species|…` and `Kestrel|Family|…`. **Grouped by family** writes one keyword tree, with each species under its family, for Lightroom Classic.
 - **Top-level keyword**: the parent keyword above each bird family when you group by family. Choose **None (start with family)** to start directly with family names.
+- **Species name language**: the language for species keywords: **English (default)** or **Same as bird names in the app**. Family names stay in English.
 - **Default fields to write**: which fields are ticked to begin with: **Star Rating**, **Color Label**, **Species Tag**, **Family Tag**, **Quality Score** and **Favorite**.
 
 See [Send your picks to Lightroom or another editor](/docs/metadata-help/).
@@ -59,7 +60,7 @@ Nothing here changes your files or the analysis.
 
 ## Performance
 
-**Fast RAW analysis**, where the species and search models run, and **Enhanced GPU performance** on Windows. See [Make analysis faster](/docs/faster-analysis/).
+**Fast RAW analysis**, where the species and search models run, and **Enhanced GPU performance** on Windows. It also says when some steps run on the CPU because the GPU refused a model. See [Make analysis faster](/docs/faster-analysis/).
 
 ## Privacy
 

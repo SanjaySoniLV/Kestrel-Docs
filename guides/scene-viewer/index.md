@@ -1,7 +1,7 @@
 ---
 title: "The scene viewer"
-checked: "7.3.0"
-updated: 2026-11-28
+checked: "7.6.0"
+updated: 2026-12-20
 topic: reviewing
 order: 2
 excerpt: "Look closely at one scene: zoom into the RAW, brighten the preview, check for blown highlights, mark favorites, switch between birds and fix the species."
@@ -24,7 +24,7 @@ Drag the line between the two images to make either one bigger. The copy buttons
 Under the images you see the file name, its star rating, its **Quality** score and its species match. From here:
 
 - **Accept**, **Undecided** and **Reject** set your decision for this photo.
-- **Favorite** (or <kbd>F</kbd>) marks a photo you love. A pink heart shows on its card, favorites are always kept when you cull, and **View → Only scenes with favorites** finds them again.
+- **Favorite** (or <kbd>F</kbd>) marks a photo you love, and clicking again (or <kbd>F</kbd>) steps up to **Best**, shown as a gold award ribbon. <kbd>Shift</kbd>+<kbd>F</kbd> sets Best directly. A pink heart shows on its card, favorites are always kept when you cull, and **View → Only scenes with favorites** finds them again. See [Keep track of your favorites](/docs/favorites/).
 - **Open** (or <kbd>Space</kbd>) opens the original in your photo editor. See [Send your picks to Lightroom or another editor](/docs/metadata-help/).
 - Press <kbd>1</kbd>–<kbd>5</kbd> to set your own star rating.
 
@@ -41,9 +41,13 @@ When a photo holds more than one bird, each one gets its own crop and Quality sc
 - <kbd>S</kbd> focuses the whole scene on the bird you're looking at, so every photo's Quality and species follow that bird.
 - <kbd>Enter</kbd> makes it the main bird for this photo.
 
-## Species tags
+## Species
 
-The top of the viewer shows the scene's **Species** and **Family** tags. Click **×** on a tag to remove it, or **+** to add one; start typing and pick from the list, which follows [your bird region](/docs/bird-regions/). When the tags are right, click **Confirm species**. Confirmed tags are kept if you re-score the folder's species later.
+Above the photo, a row shows one chip for each species in the scene. A green, amber or red dot on a chip shows how sure Kestrel is. Family chips appear only when the species doesn't already tell you the family. Click **+** to add a species. When the species are right, click **Confirm species**. Confirmed species are kept if you re-score the folder's species later.
+
+To change one, click its chip, or press <kbd>T</kbd>. The picker lists Kestrel's top guesses, numbered 1–9, then likely species from outside the folder's regions, your recent picks, and anything you type in the search box. Press a number or <kbd>Enter</kbd> to pick, or <kbd>Esc</kbd> to close. Picking a name replaces that chip and confirms the scene. When the search box is empty, <kbd>Delete</kbd> removes the species you are changing, and <kbd>←</kbd> <kbd>→</kbd> switch to another chip. Press <kbd>R</kbd> to confirm without opening the picker.
+
+The picker also finds non-bird wildlife under **Other wildlife**, unless the folder has **Hide non-bird wildlife** on.
 
 Click the pencil next to the title to give the scene a name, such as "Heron with fish".
 
@@ -56,10 +60,13 @@ Click the keyboard button at the top right for the full list. The ones you'll us
 | <kbd>←</kbd> <kbd>→</kbd> | Previous or next photo |
 | <kbd>Z</kbd> / <kbd>X</kbd> / <kbd>C</kbd> | Accept / Undecided / Reject |
 | <kbd>1</kbd>–<kbd>5</kbd> | Your own star rating |
-| <kbd>F</kbd> | Favorite |
+| <kbd>F</kbd> | Favorite, then Best |
+| <kbd>T</kbd> | Change species |
 | <kbd>Space</kbd> | Open in your photo editor |
 | <kbd>Tab</kbd> | Next scene |
-| <kbd>Ctrl</kbd>+<kbd>R</kbd> | Confirm species |
+| <kbd>R</kbd> | Confirm species |
+
+Tap <kbd>Alt</kbd> to show each key as a small badge on its control, and tap it again to hide them.
 
 You can change any of these. See [Keyboard shortcuts](/docs/keyboard-shortcuts/).
 

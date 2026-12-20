@@ -1,7 +1,7 @@
 ---
 title: "Analyze a folder"
-checked: "7.4.0"
-updated: 2026-12-07
+checked: "7.6.0"
+updated: 2026-12-20
 topic: analyzing
 order: 1
 excerpt: "Pick the folders from your outing, answer three questions about the shoot, and choose where it runs. Kestrel finds the birds, scores them, suggests species and groups bursts into scenes."
@@ -16,7 +16,7 @@ Click **Analyze folders…** at the top left. The window has three steps, shown 
 
 Click **Add folders…** and pick a folder. Pick a single outing, or a parent folder that holds many; Kestrel shows every folder inside it as a tree. Your recent folders appear as chips above the tree.
 
-Tick the folders to analyze. Each shows how many of its photos are done, for example **0/36**. The dots say where each folder stands (click the ⓘ next to the heading for the key):
+Tick the folders to analyze, or click **Select all** to tick every folder that still has photos to analyze (the button then reads **Select none**). Each shows how many of its photos are done, for example **0/36**. The dots say where each folder stands (click the ⓘ next to the heading for the key):
 
 - filled: already analyzed,
 - half-filled: partly analyzed,
@@ -38,7 +38,7 @@ Three questions about the shoot:
 
 Everything else is under **All settings**. You rarely need it, and a dot marks any option you have changed from the recommended value:
 
-- **Use the GPU when available** speeds things up on most computers. Turn it off if analysis is unstable. See [Make analysis faster](/docs/faster-analysis/).
+- **Use the GPU when available** speeds things up on most computers, and Kestrel remembers your choice next time. Turn it off if analysis is unstable. See [Make analysis faster](/docs/faster-analysis/).
 - **Photos to load ahead** keeps analysis moving. Lower it if your computer feels sluggish while Kestrel works.
 - **Retry failed photos** tries again on photos that failed last time.
 - **Detection model**: **Accurate (recommended)** suits almost every shoot. **Fast** finishes sooner but misses distant and partly hidden birds.
