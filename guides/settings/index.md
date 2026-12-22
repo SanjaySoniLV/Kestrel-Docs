@@ -1,7 +1,7 @@
 ---
 title: "Settings, section by section"
-checked: "7.6.0"
-updated: 2026-12-20
+checked: "7.7.0"
+updated: 2026-12-22
 topic: settings-and-data
 order: 1
 excerpt: "Every option in Kestrel's Settings window, what it does, and when you might change it."
@@ -68,7 +68,7 @@ What Kestrel shares to help improve the app. File names, folder paths and photos
 
 - **Share anonymous usage data**: which features are used and how long analysis takes.
 - **Send crash reports**: sends a report if Kestrel crashes, so the problem can be found and fixed.
-- **Quality feedback**: now and then the scene viewer asks you to sort a few bird crops by sharpness, which helps train a better Quality model. Choose **Always ask**, **Always share** or **Never**. **View what I've shared** and **Forget my shared feedback** are below it.
+- **Bird crops you shared**: only appears if you sent bird crops with an earlier version, which asked you to sort them by sharpness. **View what I've shared** lists them, and **Delete it** removes them from the server.
 
 The section also shows how many photos Kestrel has analyzed on this computer.
 

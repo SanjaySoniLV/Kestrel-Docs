@@ -31,13 +31,13 @@ This file lists what exists. Regenerate the tables when you add, move or rename 
 | [The scene viewer](guides/scene-viewer/index.md) | `scene-viewer` | 7.6.0 |
 | [Fix scenes and capture times](guides/fix-scenes/index.md) | `fix-scenes` | 7.3.0 |
 | [Find photos with smart search](guides/smart-search/index.md) | `smart-search` | 7.3.0 |
-| [Keep track of your favorites](guides/favorites/index.md) | `favorites` | 7.6.0 |
+| [Keep track of your favorites](guides/favorites/index.md) | `favorites` | 7.7.0 |
 
 ## Culling
 
 | Page | Slug | Checked |
 |---|---|---|
-| [Cull a folder with Cull mode](guides/cull-mode/index.md) | `cull-mode` | 7.6.0 |
+| [Cull a folder with Cull mode](guides/cull-mode/index.md) | `cull-mode` | 7.7.0 |
 | [Culling history and undo](guides/culling-history/index.md) | `culling-history` | 7.3.0 |
 | [Keyboard shortcuts and one-handed culling](guides/keyboard-shortcuts/index.md) | `keyboard-shortcuts` | 7.6.0 |
 | [Send your picks to Lightroom or another editor](guides/metadata-help/index.md) | `metadata-help` | 7.6.0 |
@@ -46,8 +46,8 @@ This file lists what exists. Regenerate the tables when you add, move or rename 
 
 | Page | Slug | Checked |
 |---|---|---|
-| [Settings, section by section](guides/settings/index.md) | `settings` | 7.6.0 |
-| [Your stats and Kestrel Rewind](guides/stats-and-rewind/index.md) | `stats-and-rewind` | 7.4.0 |
+| [Settings, section by section](guides/settings/index.md) | `settings` | 7.7.0 |
+| [Your stats and Kestrel Rewind](guides/stats-and-rewind/index.md) | `stats-and-rewind` | 7.7.0 |
 | [Where Kestrel keeps your data](guides/data-and-storage/index.md) | `data-and-storage` | 7.3.0 |
 | [Your account](guides/your-account/index.md) | `your-account` | 7.3.0 |
 | [Use Kestrel in your language](guides/languages/index.md) | `languages` | 7.4.0 |
@@ -58,15 +58,15 @@ This file lists what exists. Regenerate the tables when you add, move or rename 
 |---|---|---|
 | [Analyze in the cloud with Cloud Compute](guides/cloud-compute/index.md) | `cloud-compute` | 7.3.0 |
 | [Cloud Compute plans and your photos](guides/cloud-compute-plans/index.md) | `cloud-compute-plans` | 7.3.0 |
-| [Share an outing with Perch](guides/perch-introduction/index.md) | `perch-introduction` | 7.3.0 |
+| [Share an outing with Perch](guides/perch-introduction/index.md) | `perch-introduction` | 7.7.0 |
 | [Who can see your perch](guides/perch-sharing/index.md) | `perch-sharing` | 7.3.0 |
-| [Customize your perch](guides/perch-customize/index.md) | `perch-customize` | 7.3.0 |
+| [Customize your perch](guides/perch-customize/index.md) | `perch-customize` | 7.7.0 |
 
 ## Troubleshooting
 
 | Page | Slug | Checked |
 |---|---|---|
-| [Troubleshooting and feedback](guides/troubleshooting/index.md) | `troubleshooting` | 7.6.0 |
+| [Troubleshooting and feedback](guides/troubleshooting/index.md) | `troubleshooting` | 7.7.0 |
 
 ## Questions
 

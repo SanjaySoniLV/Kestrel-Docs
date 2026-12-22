@@ -1,7 +1,7 @@
 ---
 title: "Your stats and Kestrel Rewind"
-checked: "7.4.0"
-updated: 2026-12-07
+checked: "7.7.0"
+updated: 2026-12-22
 topic: settings-and-data
 order: 2
 excerpt: "What Settings → Stats counts, how to share it, what syncing to your account sends, and how to make your Kestrel Rewind for the year."
@@ -30,7 +30,7 @@ The species count is an estimate, shown with a `~`. It counts species from birds
 
 Click **Share your stats**, pick **Overview** or **Top 5 species**, and click **Save image**. The image shows your numbers and species only, never where your photos are.
 
-When you pass a milestone (2,500 photos, 5,000, 10,000 and so on), Kestrel shows your top species and culling numbers, with the same **Share your stats** button.
+When you pass a milestone (2,500 photos, 10,000, 25,000, 50,000, 100,000 and then every 100,000), Kestrel shows your top species and culling numbers, with the same **Share your stats** button.
 
 ## Sync your stats to your account
 

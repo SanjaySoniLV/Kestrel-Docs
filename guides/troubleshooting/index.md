@@ -1,6 +1,6 @@
 ---
 title: "Troubleshooting and feedback"
-checked: "7.6.0"
+checked: "7.7.0"
 updated: 2026-12-22
 topic: troubleshooting
 order: 1
@@ -39,9 +39,9 @@ Project Kestrel is made by one person, and every message gets read. The **Feedba
 ## Send feedback from the app
 
 1. Click **Feedback** at the bottom left of the main window.
-2. Pick what it's about: **Something's wrong**, **An idea**, **Something I like** or **Something else**.
+2. Pick what it's about: **Something's wrong**, **An idea**, **Something I like**, **A translation problem**, **My story** (how you use Kestrel, with a box to tick if it may be shared on the Kestrel website) or **Something else**.
 3. Under **Tell us more**, describe it. This is the only required box.
-4. Add an **Email for a reply** if you'd like an answer and you're not signed in.
+4. Fill in **Your email (optional)** if you'd like an answer and you're not signed in.
 5. Click **Send anonymously**, or **Send** if **Send as my account** is on.
 
 ![The Send feedback window with Something's wrong picked, a description filled in, and Include recent logs switched on](feedback-dialog.webp)
