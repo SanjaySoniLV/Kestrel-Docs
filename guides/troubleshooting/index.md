@@ -1,7 +1,7 @@
 ---
 title: "Troubleshooting and feedback"
 checked: "7.6.0"
-updated: 2026-12-20
+updated: 2026-12-22
 topic: troubleshooting
 order: 1
 excerpt: "Quick fixes for common problems, and how to send feedback, a bug report or your logs from inside the app."
@@ -29,6 +29,8 @@ Most problems have a quick fix. If yours isn't here, send feedback from the app:
 **Kestrel says a folder needs repair.** You moved, renamed or deleted photos outside Kestrel. See [Where Kestrel keeps your data](/docs/data-and-storage/).
 
 **Nikon files give poor results.** See [Nikon High Efficiency RAW files](/docs/nikon-unsupported-raws/).
+
+**Canon EOS R6 Mark III photos look pink or magenta.** This is a known issue with a workaround. See [Canon EOS R6 Mark III: pink or magenta photos](/docs/canon-r6-mark-iii/).
 
 ## Still stuck? Tell me
 
