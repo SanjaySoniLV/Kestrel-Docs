@@ -21,6 +21,7 @@ This file lists what exists. Regenerate the tables when you add, move or rename 
 | [Make analysis faster](guides/faster-analysis/index.md) | `faster-analysis` | 7.6.0 |
 | [Cameras and RAW files](guides/cameras-and-raw/index.md) | `cameras-and-raw` | 7.3.0 |
 | [Nikon High Efficiency RAW files](guides/nikon-unsupported-raws/index.md) | `nikon-unsupported-raws` | – |
+| [Canon EOS R6 Mark III: pink or magenta photos](guides/canon-r6-mark-iii/index.md) | `canon-r6-mark-iii` | 7.6.0 |
 
 ## Reviewing
 
