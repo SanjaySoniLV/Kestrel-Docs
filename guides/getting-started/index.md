@@ -1,7 +1,7 @@
 ---
 title: "Install Kestrel and take a first look"
 checked: "7.3.0"
-updated: 2026-11-28
+updated: 2026-12-22
 topic: getting-started
 order: 1
 excerpt: "Get Project Kestrel onto your Mac or Windows PC, open it for the first time, and analyze your first folder of bird photos."
@@ -51,6 +51,24 @@ Kestrel takes a few seconds per photo, so a big card is a good one to start befo
 
 Kestrel never changes your original photos while it analyzes. It saves what it finds in a hidden `.kestrel` folder inside each photo folder. [Where Kestrel keeps your data](/docs/data-and-storage/) explains what's in it.
 
+## Look around
+
+When the analysis finishes, your outing opens as a timeline. Each card is a **scene**, a group of photos taken together. [A tour of the main window](/docs/main-window/) names every part.
+
+![The timeline, with scene cards grouped by the time they were taken](/assets/app/timeline.webp)
+
+Open a scene to compare its photos. They run from sharpest to blurriest, with a close-up of the bird beside the photo, so you can look at the pose and the light. See [The scene viewer](/docs/scene-viewer/).
+
+![A scene open in the viewer, with the photo on the left, a close-up of the bird on the right and the other photos along the bottom](/assets/app/scene.webp)
+
+When you're ready to choose what to keep, click **Enter Cull mode** in the folder's header. Kestrel makes starting picks, and you check them scene by scene. Nothing is ever deleted. See [Cull a folder with Cull mode](/docs/cull-mode/).
+
+![Cull mode, with scenes listed on the left and the photos of the current scene along the bottom](/assets/app/cull-mode.webp)
+
+To find a photo later, type a bird's name in the search box, or describe what you remember, such as "feeding from a flower". See [Smart search](/docs/smart-search/).
+
+![Search results for a described photo, with the best matches first](/assets/app/search.webp)
+
 ## A question you'll see later
 
 After your first analysis, Kestrel asks whether you'd like to share anonymous usage statistics. It's optional, and you can change your answer in **Settings → Privacy**.
@@ -59,4 +77,4 @@ After your first analysis, Kestrel asks whether you'd like to share anonymous us
 
 - [How Kestrel fits into my workflow](/docs/workflow/)
 - [A tour of the main window](/docs/main-window/)
-- [Cull a folder with Cull mode](/docs/cull-mode/)
+- [Share an outing with Perch](/docs/perch-introduction/)
