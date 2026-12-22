@@ -18,7 +18,7 @@ Click **Edit perch**. Click the title to change it, and **Add a description…**
 
 In edit mode, each scene card has an eye button. Click it to hide a scene, and again to show it. Hidden scenes stay in your perch, but nobody else sees them: not on the timeline, in the species list, or when someone pages through photos.
 
-To remove photos for good or change species tags, do it in Kestrel and share the folder again. Species you fix or confirm later can also be sent with **Sync to Perch**. See [Share an outing with Perch](/docs/perch-introduction/).
+To remove photos for good or change species tags, do it in Kestrel and share the folder again. Species and favorites you change later can also be sent with **Sync to Perch**. See [Share an outing with Perch](/docs/perch-introduction/).
 
 ## Timeline notes
 

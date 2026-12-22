@@ -15,7 +15,7 @@ Perch is optional and free. It's the one part of Kestrel that puts your photos o
 - **Only the small preview images Kestrel made during analysis.** Never your original full-resolution files or RAW files.
 - The scene groupings, capture times, species tags, favorites and star ratings, so the timeline looks the way it does in Kestrel.
 
-Scenes whose species you haven't confirmed go up with the species Kestrel suggests, shown in a lighter tag, and how sure Kestrel is of each. Favorites and suggested species are included in perches published from Kestrel 7.7.0 on; earlier perches don't change.
+Scenes whose species you haven't confirmed go up with the species Kestrel suggests, shown in a lighter tag, and how sure Kestrel is of each. Suggested species are included in perches published from Kestrel 7.7.0 on.
 
 You choose which scenes go up, and rejected photos are left out unless you say otherwise.
 
@@ -52,7 +52,7 @@ Then give it a title and a description, hide scenes you'd rather not show, and a
 
 Back in Kestrel, the folder's button now reads **On Perch**. Click it to see the perch's visibility, storage used, photo count and comments, copy its share link, or **Open in browser →**.
 
-- **Fixed or confirmed a species after publishing?** Kestrel notices, and shows **Tag changes since you published** with a **Sync to Perch** button.
+- **Fixed or confirmed a species, or changed your favorites, after publishing?** Kestrel notices, and shows **Changes since you published** with a **Sync to Perch** button. Click it to see the changes, then **Sync**. Favorites you add or remove on the Perch website stay as they are.
 - **Unlink** disconnects the folder from the perch in Kestrel. It doesn't delete the perch.
 
 ## Storage
