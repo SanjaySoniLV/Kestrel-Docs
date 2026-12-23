@@ -1,7 +1,7 @@
 ---
 title: "Share an outing with Perch"
-checked: "7.3.0"
-updated: 2026-11-28
+checked: "7.7.0"
+updated: 2026-12-22
 topic: add-ons
 order: 3
 excerpt: "Publish a whole outing from Kestrel as a web page friends can open in any browser: what's uploaded, how to publish, and keeping it in step with your folder."
@@ -13,7 +13,9 @@ Perch is optional and free. It's the one part of Kestrel that puts your photos o
 ## What gets uploaded
 
 - **Only the small preview images Kestrel made during analysis.** Never your original full-resolution files or RAW files.
-- The scene groupings, capture times, species tags and star ratings, so the timeline looks the way it does in Kestrel.
+- The scene groupings, capture times, species tags, favorites and star ratings, so the timeline looks the way it does in Kestrel.
+
+Scenes whose species you haven't confirmed go up with the species Kestrel suggests, shown in a lighter tag, and how sure Kestrel is of each. Suggested species are included in perches published from Kestrel 7.7.0 on.
 
 You choose which scenes go up, and rejected photos are left out unless you say otherwise.
 
@@ -30,8 +32,8 @@ Perch needs a free Project Kestrel account. Click **Sign in** at the top of the 
 
 3. Once you're signed in, the window shows the scenes that will be uploaded. Use **Include all** and **Exclude all**, or click individual scenes, to choose what goes up.
 4. Work through **Before you upload**:
-   - **Check the capture time** of the first photo. If your camera clock was wrong, click **Adjust Capture Time** so the timeline shows the right times of day.
-   - **Confirm species tags**, so viewers can search your perch by what you saw.
+   - **Check the capture time** of the first photo. If your camera clock was wrong, click **Adjust Capture Time** so the timeline shows the right times of day. Perch shows the times exactly as they are in Kestrel, for every visitor. Do this before you publish: a later correction doesn't change a perch that's already up.
+   - **Confirm species tags**, so viewers see your names instead of Kestrel's suggestions.
    - **Review your culling.** **Don't upload rejected images** is ticked to start with. If you haven't culled yet, [Cull mode](/docs/cull-mode/) is the quickest way.
    - Check the totals: scenes, images and size. **Perch Usage** shows how much of your storage this will use.
 5. Click **Upload**.
@@ -50,7 +52,7 @@ Then give it a title and a description, hide scenes you'd rather not show, and a
 
 Back in Kestrel, the folder's button now reads **On Perch**. Click it to see the perch's visibility, storage used, photo count and comments, copy its share link, or **Open in browser →**.
 
-- **Fixed a species tag after publishing?** Kestrel notices, and shows **Tag changes since you published** with a **Sync to Perch** button.
+- **Fixed or confirmed a species, or changed your favorites, after publishing?** Kestrel notices, and shows **Changes since you published** with a **Sync to Perch** button. Click it to see the changes, then **Sync**. Favorites you add or remove on the Perch website stay as they are.
 - **Unlink** disconnects the folder from the perch in Kestrel. It doesn't delete the perch.
 
 ## Storage

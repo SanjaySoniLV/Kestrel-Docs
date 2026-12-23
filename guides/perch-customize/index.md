@@ -1,7 +1,7 @@
 ---
 title: "Customize your perch"
-checked: "7.3.0"
-updated: 2026-11-28
+checked: "7.7.0"
+updated: 2026-12-22
 topic: add-ons
 order: 5
 excerpt: "Give your perch a title and a story: edit its title and description, hide scenes, and add notes along the timeline with text and photos."
@@ -18,7 +18,7 @@ Click **Edit perch**. Click the title to change it, and **Add a description…**
 
 In edit mode, each scene card has an eye button. Click it to hide a scene, and again to show it. Hidden scenes stay in your perch, but nobody else sees them: not on the timeline, in the species list, or when someone pages through photos.
 
-To remove photos for good or change species tags, do it in Kestrel and share the folder again. Fixed species tags can also be sent with **Sync to Perch**. See [Share an outing with Perch](/docs/perch-introduction/).
+To remove photos for good or change species tags, do it in Kestrel and share the folder again. Species and favorites you change later can also be sent with **Sync to Perch**. See [Share an outing with Perch](/docs/perch-introduction/).
 
 ## Timeline notes
 
@@ -41,4 +41,4 @@ While you're in edit mode, a bar at the bottom counts your unsaved changes to th
 
 - **Cull first.** A perch of 40 sharp scenes is a pleasure; 400 near-identical frames isn't. [Cull mode](/docs/cull-mode/) and **Don't upload rejected images** do most of the work.
 - **Confirm species before you share**, so viewers can find birds with the species list.
-- **Check the capture time** before uploading, so the timeline shows the real times of day.
+- **Check the capture time** before uploading, so the timeline shows the real times of day. Perch shows them exactly as Kestrel does.

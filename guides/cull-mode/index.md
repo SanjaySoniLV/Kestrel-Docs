@@ -1,7 +1,7 @@
 ---
 title: "Cull a folder with Cull mode"
-checked: "7.6.0"
-updated: 2026-12-20
+checked: "7.7.0"
+updated: 2026-12-22
 topic: culling
 order: 1
 excerpt: "Go through an outing one scene at a time, accept or reject each photo starting from Kestrel's picks, then move the rejects aside and write your decisions for your photo editor."
@@ -43,7 +43,7 @@ Each photo shows a ring that says where its decision came from:
 
 For each scene:
 
-1. Move through the photos with <kbd>←</kbd> <kbd>→</kbd>, or hover over them. Click and hold the large image to zoom into the RAW file.
+1. Move through the photos with <kbd>←</kbd> <kbd>→</kbd>, or move the mouse over them. Click and hold the large image to zoom into the RAW file.
 2. Press <kbd>Space</kbd> to flip a photo between accept and reject, or use <kbd>Z</kbd> to accept and <kbd>C</kbd> to reject. <kbd>Shift</kbd> with either one applies it to the whole scene. Press <kbd>F</kbd> to mark a favorite; press it again for **Best**, or use <kbd>Shift</kbd>+<kbd>F</kbd>. **Reject undecided** (<kbd>V</kbd>) rejects every photo in the scene you haven't decided yourself, and keeps your own accepts, rejects and favorites.
 3. Press <kbd>Enter</kbd> to confirm the scene and open the next one.
 

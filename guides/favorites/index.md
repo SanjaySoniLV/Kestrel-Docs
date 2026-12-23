@@ -1,7 +1,7 @@
 ---
 title: "Keep track of your favorites"
-checked: "7.6.0"
-updated: 2026-12-20
+checked: "7.7.0"
+updated: 2026-12-22
 topic: reviewing
 order: 5
 excerpt: "Mark the photos you love, find them again in the Favorites strip, open them in your editor, and copy or move them to another folder."
@@ -14,7 +14,7 @@ A favorite is a photo you want to come back to: the frame you'll edit first, pri
 - Click the button again, or press <kbd>F</kbd> again, to step up to **Best**: the heart turns into a gold award ribbon. Once more takes the mark off.
 - <kbd>Shift</kbd>+<kbd>F</kbd>, or <kbd>Shift</kbd>+click on the heart, sets **Best** directly.
 
-**Best** is for your final picks. A Best photo is always a favorite too: removing the favorite also clears Best, and clearing Best keeps the favorite. Videos can't be marked Best, and Best isn't included in photo stats or Perch uploads yet.
+**Best** is for your final picks. A Best photo is always a favorite too: removing the favorite also clears Best, and clearing Best keeps the favorite. Videos can't be marked Best, and photo stats don't count Best yet. When you publish to [Perch](/docs/perch-introduction/), your favorites go along; Best photos arrive as favorites.
 
 Favorites are saved with the folder and kept if you upgrade or analyze it again. In Cull mode, **Keep at most** never drops a favorite.
 
