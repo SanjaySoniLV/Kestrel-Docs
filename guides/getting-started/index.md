@@ -1,7 +1,7 @@
 ---
 title: "Install Kestrel and take a first look"
 checked: "7.3.0"
-updated: 2026-12-22
+updated: 2026-12-23
 topic: getting-started
 order: 1
 excerpt: "Get Project Kestrel onto your Mac or Windows PC, open it for the first time, and analyze your first folder of bird photos."
@@ -41,6 +41,8 @@ A short tutorial starts on its own. It loads a few sample bird photos, so you ca
 Replay it any time with the **Tutorial** button at the bottom left.
 
 ## Analyze your first folder
+
+To see these steps on screen first, watch [Your first folder](https://youtu.be/mYGdFrnsmnQ) on YouTube. It goes from adding a folder to looking around your scenes.
 
 1. Click **Analyze folders…** at the top left.
 2. Click **Add folders…** and choose a folder of bird photos. Kestrel finds every subfolder inside it.
