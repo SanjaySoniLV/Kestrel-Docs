@@ -156,6 +156,9 @@ function installBridgeStub(data) {
     choose_directories: () => [libraryRoot],
   };
 
+  // Fixed answers a shot asks for (functions can't cross into the page).
+  for (const [name, value] of Object.entries(data.returns || {})) handlers[name] = () => value;
+
   const api = new Proxy({}, {
     get(_t, name) {
       if (typeof name !== 'string') return undefined;
