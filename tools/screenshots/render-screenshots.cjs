@@ -119,7 +119,7 @@ async function main() {
     const page = await context.newPage();
     page.on('pageerror', (e) => { if (process.env.SHOTS_DEBUG) console.warn('  [pageerror]', e.message); });
     await page.addInitScript(installBridgeStub, {
-      folders, images, libraryRoot: fx.libraryRoot, analyzed: opts.analyzed !== false, settings: opts.settings || {},
+      folders, images, libraryRoot: fx.libraryRoot, analyzed: opts.analyzed !== false, settings: opts.settings || {}, returns: opts.returns || {},
     });
     await page.goto(`${base}/${opts.html || 'visualizer.html'}${opts.query || ''}`);
     await sleep(1200);
