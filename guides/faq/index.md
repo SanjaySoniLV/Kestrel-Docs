@@ -35,7 +35,7 @@ It never deletes them. It saves its results in a hidden `.kestrel` folder beside
 
 ## Which cameras and file types work?
 
-JPEG and PNG, plus RAW files from Canon, Nikon, Sony, Fujifilm, Olympus, Panasonic, Pentax, Leica, Sigma and DNG, among others. [Cameras and RAW files](/docs/cameras-and-raw/) has the full list. Nikon's High Efficiency RAW setting can't be read yet, see [Nikon High Efficiency RAW files](/docs/nikon-unsupported-raws/).
+JPEG and PNG, plus RAW files from Canon, Nikon, Sony, Fujifilm, Olympus, Panasonic, Pentax, Leica, Sigma and DNG, among others. [Cameras and RAW files](/docs/cameras-and-raw/) has the full list. For Nikon's High Efficiency setting, Kestrel uses the JPEG inside the file, see [Nikon High Efficiency RAW files](/docs/nikon-unsupported-raws/).
 
 ## What happens when I shoot RAW and JPEG together?
 
