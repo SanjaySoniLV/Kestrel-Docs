@@ -1,12 +1,12 @@
 ---
 title: "Make analysis faster"
-checked: "7.6.0"
-updated: 2026-12-20
+checked: "8.0.0"
+updated: 2026-12-27
 topic: analyzing
 order: 3
 excerpt: "What decides how long analysis takes, and the settings that speed it up: the GPU, Fast RAW analysis, Enhanced GPU performance on Windows, and Cloud Compute."
 ---
-Kestrel looks hard at every photo: it finds each bird, outlines it, scores it and names it. On a typical laptop that takes about five seconds a photo, so 1,500 photos is roughly two hours. Here is what makes it faster or slower, and what you can change.
+Kestrel looks hard at every photo: it finds each bird, outlines it, scores it and names it. On a recent laptop with GPU acceleration that takes around a second a photo, so 1,500 photos is roughly half an hour. Without a GPU it takes longer. Here is what makes it faster or slower, and what you can change.
 
 ## What takes the time
 
@@ -15,7 +15,7 @@ Kestrel looks hard at every photo: it finds each bird, outlines it, scores it an
 - **RAW files.** Decoding a RAW file is slower than reading a JPEG, but gives better scores.
 - **Extras.** Identifying species, finding other wildlife and indexing whole photos for search each add a little.
 
-The simplest answer is to start a big folder before dinner or bed. You can browse folders that have finished while the rest carry on.
+You can start while your card is still copying, and browse folders that have finished while the rest carry on. Without a GPU, start a big folder before dinner or bed.
 
 ## Use the GPU
 
@@ -29,9 +29,9 @@ Open **Settings → Performance**. These apply to the next analysis you start.
 
 - **Fast RAW analysis** analyzes the JPEG preview your camera stores inside each RAW file, instead of decoding the RAW. It's much faster, and Quality scores are largely the same. But highlight recovery is skipped, and some older cameras store only a small preview, which gives poorer results. Cloud Compute always uses the full RAW.
 - **Species and search models run on** chooses where species identification and search run when the GPU is on. **Auto** is right for almost everyone: the GPU on Windows, and the CPU on a Mac, where the GPU can't run these models.
-- **Enhanced GPU performance** (Windows only, experimental) uses extra GPU software made for your graphics hardware. Click **Set up enhanced GPU performance**: Kestrel downloads the software from Windows and tests its models on your computer. It's turned on only if it really is faster. If anything goes wrong later, Kestrel goes back to standard GPU acceleration on its own.
+- **Enhanced GPU performance** (Windows only, experimental) uses extra GPU software made for your graphics hardware. Click **Set up enhanced GPU performance**: Kestrel downloads the software from Windows and tests its models on your computer. It's turned on only if it really is faster. If anything goes wrong later, Kestrel goes back to standard GPU acceleration on its own. **After updating to version 8.0, click Run setup again** to get the full speed. Until you do, Kestrel uses standard GPU acceleration.
 
-If a GPU driver refuses a model, Kestrel runs that part on the CPU and the folder still analyzes, more slowly. **Settings → Performance** says when some steps are on the CPU. If **Advanced diagnostics** finds the GPU gives different results from the CPU, it offers **Turn off the GPU for analysis**.
+If the GPU fails while Kestrel is analyzing, Kestrel goes back to one photo at a time for a while, which is slower but safer. If a GPU driver refuses a model, Kestrel runs that part on the CPU and the folder still analyzes, more slowly. **Settings → Performance** says when some steps are on the CPU. If **Advanced diagnostics** finds the GPU gives different results from the CPU, it offers **Turn off the GPU for analysis**.
 
 If setup doesn't finish, Kestrel offers **Send bug report**. The report includes the GPU options Windows offered, which helps support more hardware.
 
@@ -43,6 +43,7 @@ If setup doesn't finish, Kestrel offers **Send bug report**. The report includes
 
 - Turn off **Use the GPU when available** and try again.
 - On Windows, if you set up Enhanced GPU performance, turn it off in **Settings → Performance**.
+- If your graphics driver keeps crashing on Windows, see [Kestrel keeps closing while it analyzes](/docs/gpu-crashes/).
 - Tick **Retry failed photos** to try photos that failed again.
 
 If it still fails, [send a bug report](/docs/troubleshooting/) with your logs.

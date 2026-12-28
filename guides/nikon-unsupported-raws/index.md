@@ -1,6 +1,7 @@
 ---
 title: "Nikon High Efficiency RAW files"
-updated: 2026-08-01
+checked: "8.0.0"
+updated: 2026-12-27
 topic: analyzing
 order: 5
 excerpt: "Why Nikon .NEF files shot in High Efficiency (HE / HE*) lead to poor analysis results in Kestrel, and how to switch to a supported compression type."
@@ -13,7 +14,7 @@ Why your Nikon .NEF files are triggering a warning banner, and how to fix it at 
 
 Newer Nikon mirrorless bodies (Z6 III, Z8, Z9, Zf, and others) offer a RAW compression option called **High Efficiency (HE)** and **High Efficiency\* (HE\*)**. It's not a standard RAW compression scheme — it uses TicoRAW, a proprietary codec licensed from intoPIX, and reading it requires a license Nikon hasn't made available to open-source libraries.
 
-Kestrel's analysis pipeline relies on **LibRaw**, the open-source library nearly every non-Nikon photo tool uses to decode RAW files, and LibRaw cannot decompress HE/HE* data. When Kestrel opens one of these files, it can read the container but not the actual sensor data, so it falls back to the small **embedded JPEG preview** that every NEF carries for the camera's rear LCD.
+Kestrel's analysis pipeline relies on **LibRaw**, the open-source library nearly every non-Nikon photo tool uses to decode RAW files, and the version in Kestrel doesn't decompress HE/HE* data. When Kestrel opens one of these files, it can read the container but not the actual sensor data, so it falls back to the small **embedded JPEG preview** that every NEF carries for the camera's rear LCD.
 
 That fallback keeps Kestrel working rather than failing outright, but the embedded preview is:
 
@@ -40,7 +41,7 @@ No. This only affects *future* shots. Photos you've already taken in HE/HE* will
 
 ## Will Kestrel support HE/HE* eventually?
 
-Possibly, once the TicoRAW licensing situation changes for LibRaw — that's outside Kestrel's control. A few commercial tools (Topaz Photo AI, Affinity Photo) have added HE/HE* support through separate SDKs; if that becomes broadly available Kestrel will revisit it.
+Possibly, if the TicoRAW licensing situation changes — that's outside Kestrel's control. A few commercial tools (Topaz Photo AI, Affinity Photo) have added HE/HE* support through separate SDKs; if that becomes broadly available Kestrel will revisit it.
 
 ## Still stuck?
 

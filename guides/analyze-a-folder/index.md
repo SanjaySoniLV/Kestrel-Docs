@@ -1,7 +1,7 @@
 ---
 title: "Analyze a folder"
-checked: "7.6.0"
-updated: 2026-12-20
+checked: "8.0.0"
+updated: 2026-12-27
 topic: analyzing
 order: 1
 excerpt: "Pick the folders from your outing, answer three questions about the shoot, and choose where it runs. Kestrel finds the birds, scores them, suggests species and groups bursts into scenes."
@@ -41,7 +41,6 @@ Everything else is under **All settings**. You rarely need it, and a dot marks a
 - **Use the GPU when available** speeds things up on most computers, and Kestrel remembers your choice next time. Turn it off if analysis is unstable. See [Make analysis faster](/docs/faster-analysis/).
 - **Photos to load ahead** keeps analysis moving. Lower it if your computer feels sluggish while Kestrel works.
 - **Retry failed photos** tries again on photos that failed last time.
-- **Detection model**: **Accurate (recommended)** suits almost every shoot. **Fast** finishes sooner but misses distant and partly hidden birds.
 - **Detection confidence** is how sure Kestrel must be that it found an animal. Kestrel recommends 0.15; higher values miss real birds.
 - **Exposure correction** is how far Kestrel may brighten or darken the bird in its crops: **Lenient** (±3 stops), **Balanced** (±5) or **Aggressive** (±8).
 - **Seconds between shots in one scene** and **Start a new scene after a pause of** decide how bursts are grouped. You can regroup later without analyzing again; see [Fix scenes and capture times](/docs/fix-scenes/).
@@ -53,7 +52,7 @@ Everything else is under **All settings**. You rarely need it, and a dot marks a
 
 Choose where it runs. Each choice shows an estimated time:
 
-- **This computer** is free. Your computer stays busy until it finishes, at about five seconds a photo on a typical laptop.
+- **This computer** is free. Your computer stays busy until it finishes, at around a second a photo on a recent laptop with GPU acceleration, and longer without a GPU.
 - **Cloud Compute** uploads the photos and frees up your computer. It's a paid add-on and needs you to sign in. **Test my upload speed** improves its estimate. See [Analyze in the cloud with Cloud Compute](/docs/cloud-compute/).
 
 **What will happen** lists each folder and what Kestrel will do with it. Then click **Analyze N folders**.
@@ -62,7 +61,17 @@ Choose where it runs. Each choice shows an estimated time:
 
 The **Analysis Queue** panel at the bottom of the window shows each folder's progress. **Pause** and resume, **Live** to watch each photo being analyzed, or **Cancel** what's left.
 
-You can browse other folders while Kestrel works. A big batch is a good job to leave running overnight.
+You can browse other folders while Kestrel works. If the GPU fails partway through, Kestrel goes back to analyzing one photo at a time on its own.
+
+## Analyze while your card is still copying
+
+You don't have to wait for the copy to end. Add the folder and start as soon as the first photos are in it, and Kestrel analyzes each photo once it has fully arrived.
+
+- The queue shows how far it has got, for example **4 of 17 so far**.
+- Kestrel finishes 30 seconds after the last new photo arrives. To stop waiting sooner, click **Finish now**. Photos you copy later can be added by analyzing the folder again.
+- Photos can arrive in any order and still end up in the right scenes. Scenes you've already named, tagged or reviewed are never split or merged.
+
+This works for **This computer**. For [Cloud Compute](/docs/cloud-compute/), let the copy end first.
 
 ## Analyzing a folder again
 

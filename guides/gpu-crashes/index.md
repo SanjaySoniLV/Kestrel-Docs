@@ -1,11 +1,10 @@
 ---
 title: "Kestrel keeps closing while it analyzes (graphics driver crashes)"
-checked: "7.7.0"
-updated: 2026-12-26
+checked: "8.0.0"
+updated: 2026-12-27
 topic: troubleshooting
 order: 2
 excerpt: "If Kestrel closes without warning during analysis on Windows, the graphics driver is usually the cause. Update the driver, try the other GPU options, or analyze on the CPU."
-draft: true
 ---
 On Windows, Kestrel uses your graphics card to analyze photos faster. If the graphics driver crashes while it does, it takes Kestrel down with it: the window just closes, with no error message. Nothing is wrong with your photos, and the analysis you'd already finished is kept.
 
