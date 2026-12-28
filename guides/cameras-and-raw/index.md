@@ -1,7 +1,7 @@
 ---
 title: "Cameras and RAW files"
-checked: "7.3.0"
-updated: 2026-12-27
+checked: "8.0.0"
+updated: 2026-12-28
 topic: analyzing
 order: 4
 excerpt: "Which cameras and file types Kestrel reads, RAW and JPEG pairs, Apple Photos and iCloud, and what to do when a photo won't analyze."
@@ -28,7 +28,7 @@ Kestrel reads RAW files from almost every camera maker, plus JPEG, PNG and TIFF.
 
 Older formats from Kodak, Minolta, Mamiya, Leaf and Epson work too.
 
-**Two exceptions.** Nikon's **High Efficiency** RAW setting isn't decoded. Kestrel analyzes the full-size JPEG inside the file instead. See [Nikon High Efficiency RAW files](/docs/nikon-unsupported-raws/). And RAW files from the **Canon EOS R6 Mark III** can look pink or magenta. See [Canon EOS R6 Mark III: pink or magenta photos](/docs/canon-r6-mark-iii/).
+**One exception.** Nikon's **High Efficiency** RAW setting isn't decoded. Kestrel analyzes the full-size JPEG inside the file instead. See [Nikon High Efficiency RAW files](/docs/nikon-unsupported-raws/).
 
 ## RAW, JPEG, or both?
 

@@ -1,6 +1,7 @@
 ---
 title: "Nikon High Efficiency RAW files"
-updated: 2026-12-27
+checked: "8.0.0"
+updated: 2026-12-28
 topic: analyzing
 order: 5
 excerpt: "Kestrel analyzes the camera's own JPEG for Nikon files shot in High Efficiency (HE / HE*). What that changes, why, and how to get full RAW analysis."

@@ -1,7 +1,7 @@
 ---
 title: "Troubleshooting and feedback"
-checked: "7.7.0"
-updated: 2026-12-22
+checked: "8.0.0"
+updated: 2026-12-27
 topic: troubleshooting
 order: 1
 excerpt: "Quick fixes for common problems, and how to send feedback, a bug report or your logs from inside the app."
@@ -10,9 +10,9 @@ Most problems have a quick fix. If yours isn't here, send feedback from the app:
 
 ## Common problems
 
-**Analysis is slow.** About five seconds a photo is normal on a laptop, and photos with many birds take longer. See [Make analysis faster](/docs/faster-analysis/).
+**Analysis is slow.** Around a second a photo is normal on a recent laptop with GPU acceleration. Photos with many birds, and computers without a GPU, take longer. See [Make analysis faster](/docs/faster-analysis/).
 
-**Analysis stops or crashes.** Turn off **Use the GPU when available** under **All settings** in the Analyze window and try again. On Windows, also turn off **Enhanced GPU performance** in **Settings → Performance** if you set it up.
+**Analysis stops or crashes.** Turn off **Use the GPU when available** under **All settings** in the Analyze window and try again. On Windows, also turn off **Enhanced GPU performance** in **Settings → Performance** if you set it up. If Kestrel closes without warning, see [Kestrel keeps closing while it analyzes](/docs/gpu-crashes/).
 
 **Kestrel can't find my photos.** Check the files are really in the folder, not only in iCloud or the Photos library. See [Cameras and RAW files](/docs/cameras-and-raw/).
 
@@ -30,7 +30,7 @@ Most problems have a quick fix. If yours isn't here, send feedback from the app:
 
 **Nikon files give poor results.** See [Nikon High Efficiency RAW files](/docs/nikon-unsupported-raws/).
 
-**Canon EOS R6 Mark III photos look pink or magenta.** This is a known issue with a workaround. See [Canon EOS R6 Mark III: pink or magenta photos](/docs/canon-r6-mark-iii/).
+**Canon EOS R6 Mark III photos look pink or magenta.** Version 8.0 fixes this for photos you analyze from now on. See [Canon EOS R6 Mark III: pink or magenta photos](/docs/canon-r6-mark-iii/).
 
 ## Still stuck? Tell me
 

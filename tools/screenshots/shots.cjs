@@ -189,4 +189,19 @@ module.exports = [
       });
     },
   },
+  {
+    name: 'gpu-crashes',
+    async run({ openApp, save, sleep }) {
+      // The previous launches ended in two Intel graphics driver crashes.
+      const page = await openApp({
+        returns: {
+          get_recovery_status: { success: true, unclean_shutdown: true, unclean_shutdown_utc: '2026-12-12T19:30:00Z', exit_reason: 'unknown' },
+          get_gpu_crash_notice: { success: true, notice: { count: 2, vendor: 'intel', module: 'igd12umd64.dll', latest: '2026-12-12T19:40:00Z' } },
+        },
+      });
+      await page.waitForSelector('dialog.k-ask[open]', { timeout: 15000 });
+      await sleep(400);
+      await save(page, 'gpu-crashes', 'gpu-crash-dialog.webp', { selector: 'dialog.k-ask[open]' });
+    },
+  },
 ];

@@ -1,7 +1,7 @@
 ---
 title: "Frequently asked questions"
-checked: "7.4.0"
-updated: 2026-12-07
+checked: "8.0.0"
+updated: 2026-12-28
 topic: faq
 order: 1
 excerpt: "Short answers about cost, privacy, cameras, RAW and JPEG pairs, Apple Photos, how long analysis takes, and how Kestrel fits with your photo editor."
@@ -51,7 +51,7 @@ Nothing. Kestrel doesn't read or change your catalog. It can write its star rati
 
 ## How long does analysis take?
 
-Plan on about five seconds per photo on a typical computer, so 1,500 photos takes roughly two hours. Photos with several birds take a little longer, and a computer with a good graphics card can be faster. It is a good job to start before bed. [Cloud Compute](/docs/cloud-compute/) is there if you would rather not wait, and [Make analysis faster](/docs/faster-analysis/) has other tips.
+Plan on around a second per photo on a recent laptop with GPU acceleration, so 1,500 photos takes roughly half an hour. Photos with several birds take longer, and so does a computer without a GPU. You can start while your card is still copying. [Cloud Compute](/docs/cloud-compute/) is there if you would rather not wait, and [Make analysis faster](/docs/faster-analysis/) has other tips.
 
 ## Does it use my graphics card?
 

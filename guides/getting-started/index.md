@@ -1,7 +1,7 @@
 ---
 title: "Install Kestrel and take a first look"
-checked: "7.3.0"
-updated: 2026-12-23
+checked: "8.0.0"
+updated: 2026-12-27
 topic: getting-started
 order: 1
 excerpt: "Get Project Kestrel onto your Mac or Windows PC, open it for the first time, and analyze your first folder of bird photos."
@@ -49,7 +49,7 @@ To see these steps on screen first, watch [Your first folder](https://youtu.be/m
 3. Click **Next: check settings**, answer the three questions about the shoot, then click **Next** again.
 4. Choose **This computer** and click **Analyze folders**.
 
-Kestrel takes a few seconds per photo, so a big card is a good one to start before dinner. You can browse folders that have finished while the rest carry on. [Analyze a folder](/docs/analyze-a-folder/) explains each step.
+Kestrel takes around a second per photo on a recent laptop with GPU acceleration, and longer without a GPU. You can start while your card is still copying, and browse folders that have finished while the rest carry on. [Analyze a folder](/docs/analyze-a-folder/) explains each step.
 
 Kestrel never changes your original photos while it analyzes. It saves what it finds in a hidden `.kestrel` folder inside each photo folder. [Where Kestrel keeps your data](/docs/data-and-storage/) explains what's in it.
 

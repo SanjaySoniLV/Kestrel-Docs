@@ -1,7 +1,7 @@
 ---
 title: "A tour of the main window"
-checked: "7.4.0"
-updated: 2026-12-07
+checked: "8.0.0"
+updated: 2026-12-27
 topic: getting-started
 order: 3
 excerpt: "The library on the left, the timeline of scenes on the right, and the filter bar, View menu and folder actions that sit between them."
@@ -35,7 +35,7 @@ The main window is where you browse what Kestrel found. Your folders are on the 
   - **Show bird thumbnails** puts the bird crop on each card instead of the whole photo.
   - **Show videos** puts the videos in your folders on the timeline. See below.
   - **Layout**: **Relaxed** or **Compact**. Compact packs scene cards and time headers more tightly, so more fits on screen.
-  - **Multi-subject mode** also lists the other birds in each photo, which helps when you photograph flocks.
+  - **Multi-subject mode** also lists the other birds in each photo, which helps when you photograph flocks. An extra species is added to a scene when Kestrel finds it in two of the scene's photos, or is at least 90% sure of it in one.
   - **Species match threshold** hides species names Kestrel is unsure of. Names below the threshold aren't shown on scenes or used in search.
 
 ## A folder on the timeline
