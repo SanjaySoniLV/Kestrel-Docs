@@ -67,6 +67,7 @@ This file lists what exists. Regenerate the tables when you add, move or rename 
 | Page | Slug | Checked |
 |---|---|---|
 | [Troubleshooting and feedback](guides/troubleshooting/index.md) | `troubleshooting` | 7.7.0 |
+| [Kestrel keeps closing while it analyzes (graphics driver crashes)](guides/gpu-crashes/index.md) | `gpu-crashes` | 7.7.0 (draft) |
 
 ## Questions
 
