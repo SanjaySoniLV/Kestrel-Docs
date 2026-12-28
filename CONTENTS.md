@@ -8,20 +8,20 @@ This file lists what exists. Regenerate the tables when you add, move or rename 
 
 | Page | Slug | Checked |
 |---|---|---|
-| [Install Kestrel and take a first look](guides/getting-started/index.md) | `getting-started` | 7.3.0 |
-| [How Kestrel fits into my workflow](guides/workflow/index.md) | `workflow` | 7.3.0 |
-| [A tour of the main window](guides/main-window/index.md) | `main-window` | 7.4.0 |
+| [Install Kestrel and take a first look](guides/getting-started/index.md) | `getting-started` | 8.0.0 |
+| [How Kestrel fits into my workflow](guides/workflow/index.md) | `workflow` | 8.0.0 |
+| [A tour of the main window](guides/main-window/index.md) | `main-window` | 8.0.0 |
 
 ## Analyzing photos
 
 | Page | Slug | Checked |
 |---|---|---|
-| [Analyze a folder](guides/analyze-a-folder/index.md) | `analyze-a-folder` | 7.6.0 |
+| [Analyze a folder](guides/analyze-a-folder/index.md) | `analyze-a-folder` | 8.0.0 |
 | [Choose your bird region](guides/bird-regions/index.md) | `bird-regions` | 7.3.0 |
-| [Make analysis faster](guides/faster-analysis/index.md) | `faster-analysis` | 7.6.0 |
-| [Cameras and RAW files](guides/cameras-and-raw/index.md) | `cameras-and-raw` | 7.3.0 |
-| [Nikon High Efficiency RAW files](guides/nikon-unsupported-raws/index.md) | `nikon-unsupported-raws` | – |
-| [Canon EOS R6 Mark III: pink or magenta photos](guides/canon-r6-mark-iii/index.md) | `canon-r6-mark-iii` | 7.6.0 |
+| [Make analysis faster](guides/faster-analysis/index.md) | `faster-analysis` | 8.0.0 |
+| [Cameras and RAW files](guides/cameras-and-raw/index.md) | `cameras-and-raw` | 8.0.0 |
+| [Nikon High Efficiency RAW files](guides/nikon-unsupported-raws/index.md) | `nikon-unsupported-raws` | 8.0.0 |
+| [Canon EOS R6 Mark III: pink or magenta photos](guides/canon-r6-mark-iii/index.md) | `canon-r6-mark-iii` | 8.0.0 |
 
 ## Reviewing
 
@@ -56,7 +56,7 @@ This file lists what exists. Regenerate the tables when you add, move or rename 
 
 | Page | Slug | Checked |
 |---|---|---|
-| [Analyze in the cloud with Cloud Compute](guides/cloud-compute/index.md) | `cloud-compute` | 7.3.0 |
+| [Analyze in the cloud with Cloud Compute](guides/cloud-compute/index.md) | `cloud-compute` | 8.0.0 |
 | [Cloud Compute plans and your photos](guides/cloud-compute-plans/index.md) | `cloud-compute-plans` | 7.3.0 |
 | [Share an outing with Perch](guides/perch-introduction/index.md) | `perch-introduction` | 7.7.0 |
 | [Who can see your perch](guides/perch-sharing/index.md) | `perch-sharing` | 7.3.0 |
@@ -66,14 +66,14 @@ This file lists what exists. Regenerate the tables when you add, move or rename 
 
 | Page | Slug | Checked |
 |---|---|---|
-| [Troubleshooting and feedback](guides/troubleshooting/index.md) | `troubleshooting` | 7.7.0 |
-| [Kestrel keeps closing while it analyzes (graphics driver crashes)](guides/gpu-crashes/index.md) | `gpu-crashes` | 7.7.0 (draft) |
+| [Troubleshooting and feedback](guides/troubleshooting/index.md) | `troubleshooting` | 8.0.0 |
+| [Kestrel keeps closing while it analyzes (graphics driver crashes)](guides/gpu-crashes/index.md) | `gpu-crashes` | 8.0.0 |
 
 ## Questions
 
 | Page | Slug | Checked |
 |---|---|---|
-| [Frequently asked questions](guides/faq/index.md) | `faq` | 7.4.0 |
+| [Frequently asked questions](guides/faq/index.md) | `faq` | 8.0.0 |
 
 The website also generates a **Release history** page (`/docs/release-history/`) from its changelog posts. It has no source file here.
 

@@ -1,7 +1,7 @@
 ---
 title: "Analyze in the cloud with Cloud Compute"
-checked: "7.3.0"
-updated: 2026-11-28
+checked: "8.0.0"
+updated: 2026-12-27
 topic: add-ons
 order: 1
 excerpt: "Send a big folder to fast cloud GPUs instead of tying up your computer for hours: when it helps, how to start a job, and how the results come back."
@@ -16,7 +16,7 @@ Kestrel never needs it. Local analysis is free and always will be.
 - You have a months-long backlog to clear.
 - Your laptop is slow, or you'd rather not leave it busy for hours.
 
-As a rough guide, 2,000 photos take about two and a half hours on a laptop and about 15 minutes with Cloud Compute. How fast it is for you depends mostly on your upload speed.
+As a rough guide, 2,000 photos take about 15 minutes with Cloud Compute. On a recent laptop with GPU acceleration they take a little over half an hour, and without a GPU they can take hours. How fast it is for you depends mostly on your upload speed.
 
 ## Start a job
 
