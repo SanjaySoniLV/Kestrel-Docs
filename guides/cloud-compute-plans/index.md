@@ -1,19 +1,19 @@
 ---
-title: "Cloud Compute plans and your photos"
+title: "Cloud Compute credits and your photos"
 checked: "7.3.0"
-updated: 2026-11-28
+updated: 2026-12-29
 topic: add-ons
 order: 2
-excerpt: "The free allowance, monthly plans and one-time backlog packs, how usage is counted, and what happens to your photos in the cloud."
+excerpt: "Retiring January 31, 2027. How credits and usage are counted, refunds, and what happens to your photos in the cloud."
 ---
-Every new Project Kestrel account gets **2,500 photos of Cloud Compute free**, with no card needed. After that, you can subscribe for regular use or buy a one-time pack for a backlog. The current plans and prices are on the [Cloud Compute page](/cloud).
+> **Cloud Compute is retiring on January 31, 2027.** Backlog packs and subscriptions are no longer for sale. If you have credits, use them and download your results by then. [Read why](/notes/cloud-compute-retiring/)
 
-## Plans and packs
+If you bought a backlog pack, the part you haven't used will be refunded when Cloud Compute shuts down. For any question about a payment, [write to us](/contact).
+
+## Plans and credits
 
 - **Monthly plans** give you an allowance of photos each month. The allowance resets each period; unused photos don't carry over.
-- **Backlog packs** are a one-time purchase of credits. They don't expire, and they're used after your monthly allowance runs out.
-
-Both are optional. Money from Cloud Compute helps keep Kestrel going, and the app itself stays free and open source.
+- **Credits**, from a new account or a backlog pack, are used after any monthly allowance runs out. They can be used until January 31, 2027.
 
 ## How usage is counted
 

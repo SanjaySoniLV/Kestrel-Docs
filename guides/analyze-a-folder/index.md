@@ -1,7 +1,7 @@
 ---
 title: "Analyze a folder"
 checked: "8.0.0"
-updated: 2026-12-27
+updated: 2026-12-29
 topic: analyzing
 order: 1
 excerpt: "Pick the folders from your outing, answer three questions about the shoot, and choose where it runs. Kestrel finds the birds, scores them, suggests species and groups bursts into scenes."
@@ -53,7 +53,7 @@ Everything else is under **All settings**. You rarely need it, and a dot marks a
 Choose where it runs. Each choice shows an estimated time:
 
 - **This computer** is free. Your computer stays busy until it finishes, at around a second a photo on a recent laptop with GPU acceleration, and longer without a GPU.
-- **Cloud Compute** uploads the photos and frees up your computer. It's a paid add-on and needs you to sign in. **Test my upload speed** improves its estimate. See [Analyze in the cloud with Cloud Compute](/docs/cloud-compute/).
+- **Cloud Compute** uploads the photos and frees up your computer. It needs you to sign in, and it's retiring on January 31, 2027. **Test my upload speed** improves its estimate. See [Analyze in the cloud with Cloud Compute](/docs/cloud-compute/).
 
 **What will happen** lists each folder and what Kestrel will do with it. Then click **Analyze N folders**.
 

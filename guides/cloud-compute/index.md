@@ -1,12 +1,14 @@
 ---
 title: "Analyze in the cloud with Cloud Compute"
 checked: "8.0.0"
-updated: 2026-12-27
+updated: 2026-12-29
 topic: add-ons
 order: 1
-excerpt: "Send a big folder to fast cloud GPUs instead of tying up your computer for hours: when it helps, how to start a job, and how the results come back."
+excerpt: "Retiring January 31, 2027. Send a big folder to fast cloud GPUs instead of tying up your computer for hours: when it helps, how to start a job, and how the results come back."
 ---
-Cloud Compute is an optional, paid add-on. It runs the same analysis Kestrel runs on your computer, on fast cloud graphics cards, several at once. You get the same results, usually much sooner, and your computer is free while it works.
+> **Cloud Compute is retiring on January 31, 2027.** Backlog packs and subscriptions are no longer for sale. If you have credits, use them and download your results by then. [Read why](/notes/cloud-compute-retiring/)
+
+Cloud Compute is an optional add-on. It runs the same analysis Kestrel runs on your computer, on fast cloud graphics cards, several at once. You get the same results, and your computer is free while it works.
 
 Kestrel never needs it. Local analysis is free and always will be.
 
@@ -22,7 +24,7 @@ As a rough guide, 2,000 photos take about 15 minutes with Cloud Compute. On a re
 
 1. Click **Analyze folders…**, tick your folders and check the settings, as for [local analysis](/docs/analyze-a-folder/).
 2. In step **3 Run**, choose **Cloud Compute**. It shows an estimated time beside the one for **This computer**. **Test my upload speed** uploads 10 sample photos to make the estimate more accurate.
-3. Sign in if you aren't already. New accounts get 2,500 photos free. See [Cloud Compute plans and your photos](/docs/cloud-compute-plans/).
+3. Sign in if you aren't already. See [Cloud Compute credits and your photos](/docs/cloud-compute-plans/).
 4. Click **Analyze folders**.
 
 ## While it runs

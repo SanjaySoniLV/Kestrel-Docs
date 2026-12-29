@@ -1,7 +1,7 @@
 ---
 title: "Frequently asked questions"
 checked: "8.0.0"
-updated: 2026-12-28
+updated: 2026-12-29
 topic: faq
 order: 1
 excerpt: "Short answers about cost, privacy, cameras, RAW and JPEG pairs, Apple Photos, how long analysis takes, and how Kestrel fits with your photo editor."
@@ -13,7 +13,7 @@ Short answers, with links to the longer pages.
 Yes. The desktop app is free and open source, and updates are free. Two things cost money, and both are optional:
 
 - The **Mac App Store** version is a paid listing with automatic updates. It is the same app as the free download, and buying it helps fund development. [Why it is paid](/notes/app-store-release/).
-- **Cloud Compute** analyzes your photos on a fast cloud GPU instead of your own computer. See [Cloud Compute plans and your photos](/docs/cloud-compute-plans/).
+- **Cloud Compute** analyzes your photos on a fast cloud GPU instead of your own computer. It's retiring on January 31, 2027. See [Cloud Compute credits and your photos](/docs/cloud-compute-plans/).
 
 ## Which computers does it run on?
 
@@ -51,7 +51,7 @@ Nothing. Kestrel doesn't read or change your catalog. It can write its star rati
 
 ## How long does analysis take?
 
-Plan on around a second per photo on a recent laptop with GPU acceleration, so 1,500 photos takes roughly half an hour. Photos with several birds take longer, and so does a computer without a GPU. You can start while your card is still copying. [Cloud Compute](/docs/cloud-compute/) is there if you would rather not wait, and [Make analysis faster](/docs/faster-analysis/) has other tips.
+Plan on around a second per photo on a recent laptop with GPU acceleration, so 1,500 photos takes roughly half an hour. Photos with several birds take longer, and so does a computer without a GPU. You can start while your card is still copying. [Make analysis faster](/docs/faster-analysis/) has other tips.
 
 ## Does it use my graphics card?
 

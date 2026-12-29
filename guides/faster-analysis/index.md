@@ -1,10 +1,10 @@
 ---
 title: "Make analysis faster"
 checked: "8.0.0"
-updated: 2026-12-27
+updated: 2026-12-29
 topic: analyzing
 order: 3
-excerpt: "What decides how long analysis takes, and the settings that speed it up: the GPU, Fast RAW analysis, Enhanced GPU performance on Windows, and Cloud Compute."
+excerpt: "What decides how long analysis takes, and the settings that speed it up: the GPU, Fast RAW analysis and Enhanced GPU performance on Windows."
 ---
 Kestrel looks hard at every photo: it finds each bird, outlines it, scores it and names it. On a recent laptop with GPU acceleration that takes around a second a photo, so 1,500 photos is roughly half an hour. Without a GPU it takes longer. Here is what makes it faster or slower, and what you can change.
 
@@ -34,10 +34,6 @@ Open **Settings → Performance**. These apply to the next analysis you start.
 If the GPU fails while Kestrel is analyzing, Kestrel goes back to one photo at a time for a while, which is slower but safer. If a GPU driver refuses a model, Kestrel runs that part on the CPU and the folder still analyzes, more slowly. **Settings → Performance** says when some steps are on the CPU. If **Advanced diagnostics** finds the GPU gives different results from the CPU, it offers **Turn off the GPU for analysis**.
 
 If setup doesn't finish, Kestrel offers **Send bug report**. The report includes the GPU options Windows offered, which helps support more hardware.
-
-## Don't want to wait?
-
-[Cloud Compute](/docs/cloud-compute/) analyzes your photos on fast cloud GPUs while your computer is free for other things. It's a paid add-on. The Analyze window shows an estimate for both, side by side, before you start.
 
 ## If analysis stops or crashes
 
