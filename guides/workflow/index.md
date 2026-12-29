@@ -1,7 +1,7 @@
 ---
 title: "How Kestrel fits into my workflow"
 checked: "8.0.0"
-updated: 2026-12-27
+updated: 2026-12-29
 topic: getting-started
 order: 2
 excerpt: "Where Kestrel sits between your memory card and your photo editor: copy, analyze, cull, then edit only the keepers."
@@ -43,7 +43,7 @@ Click **Analyze folders…**, add the folder, check the three questions about th
 - suggests a species from the birds of your region,
 - groups photos taken a moment apart into **scenes**, so a 30-frame burst of one heron becomes one item to look at.
 
-You don't have to wait for the copy to end: Kestrel picks up new photos as they arrive. Analysis takes around a second a photo on a recent laptop with GPU acceleration, so 1,500 photos is roughly half an hour. It takes longer without a GPU. Use [Cloud Compute](/docs/cloud-compute/) if you don't want to wait. See [Analyze a folder](/docs/analyze-a-folder/).
+You don't have to wait for the copy to end: Kestrel picks up new photos as they arrive. Analysis takes around a second a photo on a recent laptop with GPU acceleration, so 1,500 photos is roughly half an hour. It takes longer without a GPU. See [Analyze a folder](/docs/analyze-a-folder/).
 
 ## 3. Cull
 

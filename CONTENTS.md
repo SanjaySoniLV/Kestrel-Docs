@@ -57,7 +57,7 @@ This file lists what exists. Regenerate the tables when you add, move or rename 
 | Page | Slug | Checked |
 |---|---|---|
 | [Analyze in the cloud with Cloud Compute](guides/cloud-compute/index.md) | `cloud-compute` | 8.0.0 |
-| [Cloud Compute plans and your photos](guides/cloud-compute-plans/index.md) | `cloud-compute-plans` | 7.3.0 |
+| [Cloud Compute credits and your photos](guides/cloud-compute-plans/index.md) | `cloud-compute-plans` | 7.3.0 |
 | [Share an outing with Perch](guides/perch-introduction/index.md) | `perch-introduction` | 7.7.0 |
 | [Who can see your perch](guides/perch-sharing/index.md) | `perch-sharing` | 7.3.0 |
 | [Customize your perch](guides/perch-customize/index.md) | `perch-customize` | 7.7.0 |

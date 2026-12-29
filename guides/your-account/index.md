@@ -1,7 +1,7 @@
 ---
 title: "Your account"
 checked: "7.3.0"
-updated: 2026-11-28
+updated: 2026-12-29
 topic: settings-and-data
 order: 4
 excerpt: "When you need a Project Kestrel account, how to sign in, what the Account window shows, how support conversations work, and how to delete your account."
@@ -20,7 +20,7 @@ One account works everywhere: in the app on all your computers, on the Perch web
 
 Once you're signed in, click your account at the top of the library. The Account window shows:
 
-- **Cloud Compute**: your plan, how much you have analyzed this period, what's left, any credits, and your past jobs. A monthly plan's allowance resets each period; credits don't expire.
+- **Cloud Compute**: your plan, how much you have analyzed this period, what's left, any credits, and your past jobs. A monthly plan's allowance resets each period; credits can be used until Cloud Compute retires on January 31, 2027.
 - **Perch**: how much storage your perches use, and a list of them.
 - **Manage my account**: opens your account page on the web, for your name, email address, sign-in methods and billing.
 - **Sign out**.
