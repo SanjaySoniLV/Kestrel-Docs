@@ -8,7 +8,7 @@ excerpt: "Retiring January 31, 2027. How credits and usage are counted, refunds,
 ---
 > **Cloud Compute is retiring on January 31, 2027.** Backlog packs and subscriptions are no longer for sale. If you have credits, use them and download your results by then. [Read why](/notes/cloud-compute-retiring/)
 
-If you bought a backlog pack, the part you haven't used will be refunded when Cloud Compute shuts down. For any question about a payment, [write to us](/contact).
+Backlog packs are being refunded in full, and their credits still work until January 31, 2027. For any question about a payment, [write to us](/contact).
 
 ## Plans and credits
 
